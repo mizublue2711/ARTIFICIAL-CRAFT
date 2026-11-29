@@ -10,8 +10,11 @@ import { BookData } from '../../types/flipbook';
 
 export { enBooks, viBooks };
 
+export const BOOKS_REGISTRY_EN: BookData[] = enBooks;
+export const BOOKS_REGISTRY_VI: BookData[] = viBooks;
+
 export const getBooksByLocale = (locale: 'en' | 'vi' = 'en'): BookData[] => {
-  return locale === 'vi' ? viBooks : enBooks;
+  return locale === 'vi' ? BOOKS_REGISTRY_VI : BOOKS_REGISTRY_EN;
 };
 
 export const BOOKS_REGISTRY: BookData[] = [

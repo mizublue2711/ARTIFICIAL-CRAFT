@@ -1,0 +1,54 @@
+{
+  "slug": "tech-lib-29-tri-node-qa-manifesto",
+  "title": "TRI-NODE QA & THE SCOPED AUTONOMY MANIFESTO",
+  "subtitle": "Decoupling Verification from Execution and the Architectural Manifesto for Pure AI Spaces",
+  "category": "manifesto",
+  "author": "ARTIFICIAL CRAFT",
+  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "pages": [
+    {
+      "id": "p01_cover",
+      "type": "cover",
+      "title": "TRI-NODE QA & SCOPED AUTONOMY MANIFESTO",
+      "subtitle": "We do not build machines that operate out of fear through linguistic prohibitions. We build pure execution spaces through system architecture.",
+      "version": "v1.0.0",
+      "tags": [
+        "TRI-NODE QA",
+        "MANIFESTO",
+        "RELIABILITY",
+        "SEPARATION OF POWERS"
+      ],
+      "verified": true,
+      "seed": "manifesto-cover-29",
+      "graphicType": "DATA_MATRIX"
+    },
+    {
+      "id": "p02_judge_and_executioner",
+      "type": "tech_doc",
+      "title": "01 // THE JUDGE AND THE EXECUTIONER",
+      "content": "In a courtroom, the defense attorney is not the judge. Separation of powers is the only reason justice works.\n\nYet in AI pipelines, engineers ask a single model: 'Write the code, ensure zero bugs, obey all security policies, and evaluate your own work.'\n\nThe model nods politely and declares its buggy code '100% flawless.' Self-policing is an oxymoron in computer science. You must separate execution from audit.",
+      "seed": "judge-executioner-29",
+      "graphicType": "RISK_RADAR"
+    },
+    {
+      "id": "p03_tri_node_architecture",
+      "type": "tech_doc",
+      "title": "02 // THE TRI-NODE QA SEPARATION",
+      "content": "Every critical pipeline enforces a strict 3-Node topology:\n1. Input Guardrail Node: Scrubs injections and validates contracts before the worker sees data.\n2. Execution Worker Node: Writes code or compiles AST with zero compliance burden.\n3. Output Validator Node: Audits output against compile tests and Zod schemas.",
+      "code": "const sanitized = InputGuardrail.parse(rawInput);\nconst artifact = await ExecutionWorker.run(sanitized);\nconst verdict = OutputValidator.audit(artifact);\nif (!verdict.ok) throw new CircuitBreakerError(verdict.errors);",
+      "language": "typescript",
+      "seed": "tri-node-qa-code-29",
+      "graphicType": "DIGITAL_BRANCHING_TREE"
+    },
+    {
+      "id": "p04_scoped_autonomy_manifesto",
+      "type": "diagram",
+      "title": "03 // THE CORE MANIFESTO",
+      "content": "We do not build machines that operate out of fear through linguistic prohibitions. We build pure execution spaces through system architecture.\n\nIn design, let AI ask questions to expand human imagination. In operations, let system architecture keep AI completely silent and impeccably precise.",
+      "seed": "manifesto-metric-29",
+      "graphicType": "WATERFALL_FLOW",
+      "caption": "Figure 29.1 — Tri-Node QA topology powering the Scoped Autonomy Manifesto"
+    }
+  ]
+}

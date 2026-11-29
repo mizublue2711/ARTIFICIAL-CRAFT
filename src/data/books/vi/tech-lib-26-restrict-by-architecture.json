@@ -1,0 +1,54 @@
+{
+  "slug": "tech-lib-26-restrict-by-architecture",
+  "title": "CẤM BẰNG KIẾN TRÚC, DẪN BẰNG KHẲNG ĐỊNH",
+  "subtitle": "Triệt tiêu hiện tượng nhiễu phân phối chú ý bằng cách thay thế câu lệnh phủ định bằng rào chắn kiến trúc",
+  "category": "manifesto",
+  "author": "ARTIFICIAL CRAFT",
+  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "pages": [
+    {
+      "id": "p01_cover",
+      "type": "cover",
+      "title": "CẤM BẰNG KIẾN TRÚC, DẪN BẰNG KHẲNG ĐỊNH",
+      "subtitle": "Càng cấm đoán bằng lời, AI càng chỉ nghĩ về điều cấm. Hãy ngừng kiểm duyệt ngôn từ. Hãy xây tường bằng kiến trúc.",
+      "version": "v1.0.0",
+      "tags": [
+        "SCOPED AUTONOMY",
+        "KIẾN TRÚC",
+        "PROMPTING",
+        "ZOD GUARDRAILS"
+      ],
+      "verified": true,
+      "seed": "restrict-by-architecture-cover-26",
+      "graphicType": "RISK_RADAR"
+    },
+    {
+      "id": "p02_pink_elephant_trap",
+      "type": "tech_doc",
+      "title": "01 // ĐỪNG NGHĨ VỀ CON VOI MÀU HỒNG",
+      "content": "Hãy thử làm thí nghiệm này: Đừng nghĩ về con voi màu hồng. Bạn vừa nghĩ về cái gì? Đúng con voi màu hồng.\n\nCác kỹ sư đang làm điều đó với AI mỗi ngày. Họ nhồi vào System Prompt hàng tá lệnh cấm: 'KHÔNG ĐƯỢC bịa đặt.' 'KHÔNG ĐƯỢC xuất markdown.' 'KHÔNG ĐƯỢC sửa hàm có sẵn.'\n\nNăm mươi dòng phủ định. Rồi họ kinh ngạc khi mô hình sinh ảo giác, trôi ngữ cảnh và vỡ layout. Vì bạn đã đốt 80% cửa sổ chú ý vào thứ bạn ghét, thay vì thứ bạn cần.",
+      "seed": "attention-dilution-code-26",
+      "graphicType": "NEURAL_MESH"
+    },
+    {
+      "id": "p03_attention_dilution",
+      "type": "tech_doc",
+      "title": "02 // NHIỄU PHÂN PHỐI CHÚ Ý",
+      "content": "Mô hình ngôn ngữ vận hành bằng trọng số chú ý hữu hạn. Mỗi từ phủ định—không được, cấm, tránh, đừng—kích hoạt chính xác vùng nơ-ron mà bạn muốn triệt tiêu.\n\nMỗi câu 'DO NOT' đốt tài nguyên để né tránh thay vì tối ưu đầu ra. Prompt thuần khiết chỉ dùng ONLY DO. Lời giải là sự lược bỏ mang tính kiến trúc.",
+      "code": "const WorkerOutputSchema = z.object({\n  role: z.literal('PURE_BUILDER'),\n  payload: z.string().min(1),\n});\n// Khóa ranh giới bằng code, giữ prompt thuần khẳng định\nconst validated = WorkerOutputSchema.parse(rawResult);",
+      "language": "typescript",
+      "seed": "attention-dilution-weights-26",
+      "graphicType": "DIGITAL_BRANCHING_TREE"
+    },
+    {
+      "id": "p04_scoped_autonomy_rule",
+      "type": "diagram",
+      "title": "03 // KHẲNG ĐỊNH BÊN TRONG, MÃ NGUỒN BÊN NGOÀI",
+      "content": "Tách biệt hệ thống thành hai thế giới:\n1. Bên trong Worker: Khẳng định tuyệt đối (ONLY DO). Một vai trò, một đầu vào, một chuẩn đầu ra, một mục tiêu tối ưu.\n2. Bên ngoài Worker: Cưỡng chế bằng cấu trúc. Tước quyền ghi ổ đĩa thay vì xin AI đừng xóa tệp. Hứng đầu ra qua cổng Zod Schema.",
+      "seed": "sandboxing-bento-26",
+      "graphicType": "ISOMETRIC_CAD",
+      "caption": "Hình 26.1 — Cấm bằng kiến trúc bên ngoài, dẫn dắt bằng khẳng định thuần khiết bên trong"
+    }
+  ]
+}

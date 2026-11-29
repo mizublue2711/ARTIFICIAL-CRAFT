@@ -1,0 +1,54 @@
+{
+  "slug": "tech-lib-27-action-space-scoping",
+  "title": "ACTION SPACE SCOPING & THE PURE WORKER",
+  "subtitle": "Designing Closed Execution Environments Where the Concept of Violation Cannot Exist",
+  "category": "manifesto",
+  "author": "ARTIFICIAL CRAFT",
+  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "pages": [
+    {
+      "id": "p01_cover",
+      "type": "cover",
+      "title": "ACTION SPACE SCOPING & THE PURE WORKER",
+      "subtitle": "A worker cannot violate rules if unauthorized tools do not exist in its universe. Eliminate temptation through scope.",
+      "version": "v1.0.0",
+      "tags": [
+        "ACTION SPACE",
+        "SANDBOXING",
+        "PURE WORKER",
+        "ZERO BREACH"
+      ],
+      "verified": true,
+      "seed": "action-space-scoping-cover-27",
+      "graphicType": "ISOMETRIC_CAD"
+    },
+    {
+      "id": "p02_bank_vault_illusion",
+      "type": "tech_doc",
+      "title": "01 // THE BANK VAULT ILLUSION",
+      "content": "You don't keep bank robbers away by hanging a sign that says 'Please do not rob the vault.' You build ten-inch steel walls and lock the door.\n\nYet in multi-agent automation, engineers grant root database credentials, full API tools, and shell access—then type: 'Please don't delete user tables.'\n\nThat is wishful thinking. If the tool is in the context window, invocation probability is never zero. The only true guardrail is physical absence.",
+      "seed": "bank-vault-illusion-27",
+      "graphicType": "RISK_RADAR"
+    },
+    {
+      "id": "p03_pure_execution_env",
+      "type": "tech_doc",
+      "title": "02 // THE CLOSED BOX PARADIGM",
+      "content": "Never grant global database access to a visual summarizer. Every AI Worker must inhabit a strictly scoped room with one math library, one input contract, and zero network or disk write access.\n\nWhen unauthorized tools do not exist in the schema, 'unauthorized action' cannot be formulated.",
+      "code": "const PureTrajectoryWorker = defineWorker({\n  inputs: ['coordinates[]'],\n  tools: ['cubicBSpline'], // No fs, no net, no db\n  output: 'curvePoints[]',\n});",
+      "language": "typescript",
+      "seed": "closed-box-rubik-27",
+      "graphicType": "COMPOSITE_MONOLITH"
+    },
+    {
+      "id": "p04_concentration_on_craft",
+      "type": "diagram",
+      "title": "03 // ZERO-PROBABILITY BREACHES",
+      "content": "Eliminate the fear of violation and the Worker operates with 100% focus on its craft. No defensive apologies, no second-guessing—just surgical algorithmic speed.\n\nTrue agentic freedom is not giving an AI everything. It is giving an AI a clean canvas where it can never fail.",
+      "seed": "zero-breach-engine-27",
+      "graphicType": "AUTOMATION_FLOW",
+      "caption": "Figure 27.1 — Closed action space where external breach paths are physically disconnected"
+    }
+  ]
+}

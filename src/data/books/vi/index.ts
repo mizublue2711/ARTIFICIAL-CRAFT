@@ -15,6 +15,10 @@ import book14 from './book-14-client-side-webm-exporter.json';
 import book19 from './tech-lib-19-vibepath-4stage-flight.json';
 import book20 from './tech-lib-20-vibepath-bspline-polygon.json';
 import book21 from './tech-lib-21-vibepath-nle-assets.json';
+import book26 from './tech-lib-26-restrict-by-architecture.json';
+import book27 from './tech-lib-27-action-space-scoping.json';
+import book28 from './tech-lib-28-phase-polarized-interaction.json';
+import book29 from './tech-lib-29-tri-node-qa-manifesto.json';
 import { BookData } from '../../../types/flipbook';
 
 export const viBooks: BookData[] = [
@@ -35,4 +39,8 @@ export const viBooks: BookData[] = [
   book19 as BookData,
   book20 as BookData,
   book21 as BookData,
+  book26 as BookData,
+  book27 as BookData,
+  book28 as BookData,
+  book29 as BookData,
 ];

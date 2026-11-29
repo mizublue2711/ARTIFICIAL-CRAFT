@@ -1,0 +1,54 @@
+{
+  "slug": "tech-lib-26-restrict-by-architecture",
+  "title": "RESTRICT BY ARCHITECTURE, GUIDE BY AFFIRMATION",
+  "subtitle": "Eliminating Attention Dilution by Replacing Negative Prompts with Architectural Sandboxing",
+  "category": "manifesto",
+  "author": "ARTIFICIAL CRAFT",
+  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "pages": [
+    {
+      "id": "p01_cover",
+      "type": "cover",
+      "title": "RESTRICT BY ARCHITECTURE, GUIDE BY AFFIRMATION",
+      "subtitle": "Tell an AI what not to do, and it thinks about nothing else. Stop policing language. Build structural walls instead.",
+      "version": "v1.0.0",
+      "tags": [
+        "SCOPED AUTONOMY",
+        "ARCHITECTURE",
+        "PROMPTING",
+        "ZOD GUARDRAILS"
+      ],
+      "verified": true,
+      "seed": "restrict-by-architecture-cover-26",
+      "graphicType": "RISK_RADAR"
+    },
+    {
+      "id": "p02_pink_elephant_trap",
+      "type": "tech_doc",
+      "title": "01 // DON'T THINK OF A PINK ELEPHANT",
+      "content": "Try this experiment: Do not think of a pink elephant. What did you just think of? A pink elephant.\n\nEngineers do this to AI models every day. They write system prompts bloated with prohibitions: 'DO NOT hallucinate.' 'DO NOT output markdown.' 'DO NOT modify existing functions.'\n\nFifty lines of negative commands. Then they wonder why the model hallucinates, drops context, and breaks the layout. You spent 80% of its attention window defining what you hate, rather than what you need.",
+      "seed": "attention-dilution-code-26",
+      "graphicType": "NEURAL_MESH"
+    },
+    {
+      "id": "p03_attention_dilution",
+      "type": "tech_doc",
+      "title": "02 // ATTENTION DILUTION & PURE PROMPTS",
+      "content": "Language models run on finite attention weights. When a negative token—never, cannot, do not—enters the context window, it activates the exact neural pathways you want to suppress.\n\nEvery 'DO NOT' burns compute on avoidance instead of excellence. Pure prompts say ONLY DO. The solution is not a longer prompt; it is architectural subtraction.",
+      "code": "const WorkerOutputSchema = z.object({\n  role: z.literal('PURE_BUILDER'),\n  payload: z.string().min(1),\n});\n// Enforce boundaries in code, keep prompt affirmative\nconst validated = WorkerOutputSchema.parse(rawResult);",
+      "language": "typescript",
+      "seed": "attention-dilution-weights-26",
+      "graphicType": "DIGITAL_BRANCHING_TREE"
+    },
+    {
+      "id": "p04_scoped_autonomy_rule",
+      "type": "diagram",
+      "title": "03 // AFFIRMATION INSIDE, CODE OUTSIDE",
+      "content": "Separate the system into two realms:\n1. Inside the Worker: Pure Affirmation (ONLY DO). One role, one input, one output format, one optimization target.\n2. Outside the Worker: Architectural Enforcement. Revoke write permissions instead of asking AI not to delete files. Route outputs through strict Zod schema gates.",
+      "seed": "sandboxing-bento-26",
+      "graphicType": "ISOMETRIC_CAD",
+      "caption": "Figure 26.1 — Restrict by architecture outside, guide by pure affirmation inside"
+    }
+  ]
+}

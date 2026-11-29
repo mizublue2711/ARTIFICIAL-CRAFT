@@ -1,0 +1,54 @@
+{
+  "slug": "tech-lib-28-phase-polarized-interaction",
+  "title": "PHASE-POLARIZED INTERACTION: HOT HEAD VS COLD HEAD",
+  "subtitle": "Switching Between Exploratory Dialogue in Design and Headless Determinism in Automation",
+  "category": "manifesto",
+  "author": "ARTIFICIAL CRAFT",
+  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "pages": [
+    {
+      "id": "p01_cover",
+      "type": "cover",
+      "title": "PHASE-POLARIZED INTERACTION",
+      "subtitle": "A creative partner must challenge you. An automated engine must shut up and execute. Never mix the two states.",
+      "version": "v1.0.0",
+      "tags": [
+        "HOT HEAD",
+        "COLD HEAD",
+        "GOVERNANCE",
+        "DETERMINISM"
+      ],
+      "verified": true,
+      "seed": "phase-polarized-cover-28",
+      "graphicType": "AUTOMATION_FLOW"
+    },
+    {
+      "id": "p02_two_personas",
+      "type": "tech_doc",
+      "title": "01 // THE TWO PERSONAS OF AI",
+      "content": "You don't talk to a jazz musician the same way you talk to an air traffic controller. One needs improvisational freedom. The other needs zero tolerance for deviation.\n\nYet most teams use one lukewarm setting for every task. The creative bot acts like a timid bureaucrat. The production script acts like an overconfident poet, hallucinating missing fields.\n\nBoth fail. We fix this through Phase-Polarized Interaction.",
+      "seed": "two-personas-28",
+      "graphicType": "NEURAL_MESH"
+    },
+    {
+      "id": "p03_hot_head_explorer",
+      "type": "tech_doc",
+      "title": "02 // THE 'HOT HEAD' DESIGN MODE",
+      "content": "When crafting 3D environments, spatial layouts, or narrative copy, unlock Hot Head Mode: 80% creative exploration, 20% engineering constraints (Swiss grid, polycount, shader limits).\n\nThrough an Active Clarification Loop, the AI critiques assumptions, spots lighting blindspots, and spars with the Art Director.",
+      "code": "const interactionPolicy = phase === 'DESIGN'\n  ? { mode: 'HOT_HEAD', freedom: 0.8, askClarifications: true }\n  : { mode: 'COLD_HEAD', freedom: 0.0, strictSchema: true };",
+      "language": "typescript",
+      "seed": "hot-head-design-28",
+      "graphicType": "ISOMETRIC_CAD"
+    },
+    {
+      "id": "p04_cold_head_engine",
+      "type": "diagram",
+      "title": "03 // THE 'COLD HEAD' PRODUCTION ENGINE",
+      "content": "When blueprints enter production automation (n8n, Dify, headless render queues), activate Cold Head Mode: 85% architectural lock, 0% speculation.\n\nZero conversation. If a field is missing, break the circuit, route to the Dead Letter Queue, and alert humans in milliseconds. Hot in the studio. Cold on the factory floor.",
+      "seed": "cold-head-prod-28",
+      "graphicType": "DATA_MATRIX",
+      "caption": "Figure 28.1 — Polarized transition between Hot Head creative sparring and Cold Head execution"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "tech-lib-29-tri-node-qa-manifesto",
+  "title": "MÔ THỨC QA 3 NÚT & BẢN TUYÊN NGÔN TỰ CHỦ ĐỊNH KHUNG",
+  "subtitle": "Tách biệt kiểm định khỏi thực thi và bản tuyên ngôn kiến tạo không gian thuần khiết cho AI",
+  "category": "manifesto",
+  "author": "ARTIFICIAL CRAFT",
+  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "pages": [
+    {
+      "id": "p01_cover",
+      "type": "cover",
+      "title": "MÔ THỨC QA 3 NÚT & TUYÊN NGÔN TỰ CHỦ ĐỊNH KHUNG",
+      "subtitle": "Chúng ta không xây dựng những cỗ máy biết sợ hãi bằng rào cản ngôn từ. Chúng ta kiến tạo không gian thực thi thuần khiết bằng kiến trúc hệ thống.",
+      "version": "v1.0.0",
+      "tags": [
+        "QA 3 NÚT",
+        "TUYÊN NGÔN",
+        "ĐỘ TIN CẬY",
+        "PHÂN QUYỀN"
+      ],
+      "verified": true,
+      "seed": "manifesto-cover-29",
+      "graphicType": "DATA_MATRIX"
+    },
+    {
+      "id": "p02_judge_and_executioner",
+      "type": "tech_doc",
+      "title": "01 // VỪA ĐÁ BÓNG VỪA THỔI CÒI",
+      "content": "Tại tòa án, luật sư bào chữa không thể kiêm luôn thẩm phán. Sự phân quyền độc lập là lý do duy nhất khiến công lý tồn tại.\n\nThế nhưng trong luồng AI, người ta bắt một mô hình duy nhất: 'Viết code, tự kiểm tra bug, tự tuân thủ bảo mật và tự chấm điểm cho mình.'\n\nMô hình gật đầu tự khen đoạn code lỗi là 'hoàn hảo 100%'. Tự phê bình là điều ấu trĩ nhất trong khoa học máy tính. Phải tách tầng thực thi khỏi tầng kiểm định.",
+      "seed": "judge-executioner-29",
+      "graphicType": "RISK_RADAR"
+    },
+    {
+      "id": "p03_tri_node_architecture",
+      "type": "tech_doc",
+      "title": "02 // KIẾN TRÚC QA 3 NÚT ĐỘC LẬP",
+      "content": "Mọi đường ống trọng yếu phải đi qua 3 nút độc lập:\n1. Nút Tiền trạm: Lọc sạch injection và kiểm tra hợp đồng dữ liệu trước khi Worker thấy dữ liệu.\n2. Nút Thực thi: Viết code hoặc biên dịch AST, không bận tâm chính sách kiểm duyệt.\n3. Nút Hậu kiểm: Đối chiếu đầu ra với test biên dịch và Zod Schema.",
+      "code": "const sanitized = InputGuardrail.parse(rawInput);\nconst artifact = await ExecutionWorker.run(sanitized);\nconst verdict = OutputValidator.audit(artifact);\nif (!verdict.ok) throw new CircuitBreakerError(verdict.errors);",
+      "language": "typescript",
+      "seed": "tri-node-qa-code-29",
+      "graphicType": "DIGITAL_BRANCHING_TREE"
+    },
+    {
+      "id": "p04_scoped_autonomy_manifesto",
+      "type": "diagram",
+      "title": "03 // BẢN TUYÊN NGÔN HỆ THỐNG",
+      "content": "Chúng ta không xây dựng những cỗ máy biết sợ hãi bằng rào cản ngôn từ. Chúng ta kiến tạo không gian thực thi thuần khiết bằng kiến trúc hệ thống.\n\nKhi thiết kế, hãy để AI đặt câu hỏi mở rộng nhận thức con người. Khi vận hành, hãy để kiến trúc giữ cho AI sự tĩnh lặng và chính xác tuyệt đối.",
+      "seed": "manifesto-metric-29",
+      "graphicType": "WATERFALL_FLOW",
+      "caption": "Hình 29.1 — Mô thức QA 3 nút hiện thực hóa Bản tuyên ngôn Tự chủ có định khung"
+    }
+  ]
+}

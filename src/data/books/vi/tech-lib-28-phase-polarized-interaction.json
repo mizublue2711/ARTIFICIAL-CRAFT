@@ -1,0 +1,54 @@
+{
+  "slug": "tech-lib-28-phase-polarized-interaction",
+  "title": "PHÂN CỰC CHẾ ĐỘ TƯƠNG TÁC: ĐẦU NÓNG VÀ ĐẦU LẠNH",
+  "subtitle": "Chuyển đổi linh hoạt giữa đối thoại phản biện khi thiết kế và thực thi câm lặng khi tự động hóa",
+  "category": "manifesto",
+  "author": "ARTIFICIAL CRAFT",
+  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "pages": [
+    {
+      "id": "p01_cover",
+      "type": "cover",
+      "title": "PHÂN CỰC CHẾ ĐỘ TƯƠNG TÁC",
+      "subtitle": "Bạn đồng hành sáng tạo phải biết phản biện. Cỗ máy vận hành phải câm lặng thực thi. Tuyệt đối không lẫn lộn hai trạng thái.",
+      "version": "v1.0.0",
+      "tags": [
+        "ĐẦU NÓNG",
+        "ĐẦU LẠNH",
+        "QUẢN TRỊ AI",
+        "TẤT ĐỊNH"
+      ],
+      "verified": true,
+      "seed": "phase-polarized-cover-28",
+      "graphicType": "AUTOMATION_FLOW"
+    },
+    {
+      "id": "p02_two_personas",
+      "type": "tech_doc",
+      "title": "01 // HAI NHÂN CÁCH CỦA CỖ MÁY",
+      "content": "Bạn không thể trò chuyện với nhạc công jazz theo cách trao đổi với nhân viên kiểm soát không lưu. Một bên cần ngẫu hứng. Bên kia đòi hỏi độ chính xác không sai số.\n\nPhần lớn đội ngũ dùng chung một cấu hình lơ lửng. Bot sáng tạo thì rụt rè như viên chức. Script vận hành lại hành xử như thi sĩ, tự bịa dữ liệu khi thiếu trường.\n\nCả hai đều sụp đổ. Ta giải quyết bằng Phân cực tương tác theo giai đoạn.",
+      "seed": "two-personas-28",
+      "graphicType": "NEURAL_MESH"
+    },
+    {
+      "id": "p03_hot_head_explorer",
+      "type": "tech_doc",
+      "title": "02 // CHẾ ĐỘ 'ĐẦU NÓNG' KHI SÁNG TẠO",
+      "content": "Khi xây dựng không gian 3D, thiết kế UI hay phác thảo thông điệp, hãy bật chế độ Đầu nóng: 80% tự do khai phá, 20% ràng buộc kỹ thuật (hệ lưới Thụy Sĩ, đa giác, shader).\n\nQua Vòng lặp làm rõ chủ động, AI phản biện giả định, vạch ra điểm mù ánh sáng và làm đối trọng cho Giám đốc nghệ thuật.",
+      "code": "const interactionPolicy = phase === 'DESIGN'\n  ? { mode: 'HOT_HEAD', freedom: 0.8, askClarifications: true }\n  : { mode: 'COLD_HEAD', freedom: 0.0, strictSchema: true };",
+      "language": "typescript",
+      "seed": "hot-head-design-28",
+      "graphicType": "ISOMETRIC_CAD"
+    },
+    {
+      "id": "p04_cold_head_engine",
+      "type": "diagram",
+      "title": "03 // CHẾ ĐỘ 'ĐẦU LẠNH' TRONG VẬN HÀNH",
+      "content": "Khi bản thiết kế sang dây chuyền tự động hóa (n8n, Dify, render headless), hãy kích hoạt Đầu lạnh: 85% khóa cứng kiến trúc, 0% suy diễn.\n\nKhông xã giao. Thiếu dữ liệu là ngắt mạch ngay lập tức, đẩy về Dead Letter Queue và bắn cảnh báo cho con người. Cháy hết mình trong phòng thiết kế. Lạnh lùng trên dây chuyền sản xuất.",
+      "seed": "cold-head-prod-28",
+      "graphicType": "DATA_MATRIX",
+      "caption": "Hình 28.1 — Chuyển đổi phân cực giữa đối thoại Đầu nóng và thực thi tất định Đầu lạnh"
+    }
+  ]
+}

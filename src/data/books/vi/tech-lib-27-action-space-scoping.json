@@ -1,0 +1,54 @@
+{
+  "slug": "tech-lib-27-action-space-scoping",
+  "title": "THU HẸP KHÔNG GIAN HÀNH ĐỘNG & WORKER THUẦN KHIẾT",
+  "subtitle": "Kiến tạo môi trường thực thi khép kín nơi khái niệm vi phạm không thể tồn tại",
+  "category": "manifesto",
+  "author": "ARTIFICIAL CRAFT",
+  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "pages": [
+    {
+      "id": "p01_cover",
+      "type": "cover",
+      "title": "THU HẸP KHÔNG GIAN HÀNH ĐỘNG",
+      "subtitle": "Worker không thể phạm luật nếu công cụ ngoài phạm vi không tồn tại trong vũ trụ của nó. Xóa bỏ rủi ro bằng cách cô lập không gian.",
+      "version": "v1.0.0",
+      "tags": [
+        "ACTION SPACE",
+        "SANDBOXING",
+        "PURE WORKER",
+        "ZERO BREACH"
+      ],
+      "verified": true,
+      "seed": "action-space-scoping-cover-27",
+      "graphicType": "ISOMETRIC_CAD"
+    },
+    {
+      "id": "p02_bank_vault_illusion",
+      "type": "tech_doc",
+      "title": "01 // ẢO TƯỞNG VỀ HẦM NGÂN HÀNG",
+      "content": "Bạn không bảo vệ kho tiền ngân hàng bằng tấm biển 'Làm ơn đừng cướp tiền'. Bạn đúc tường thép dày mười inch và khóa chặt cửa hầm.\n\nThế nhưng trong hệ thống đa tác nhân, kỹ sư cấp quyền quản trị database, toàn quyền API và terminal—rồi viết vào prompt: 'Cẩn thận đừng xóa bảng người dùng.'\n\nĐó là sự ngây thơ. Nếu công cụ còn trong cửa sổ ngữ cảnh, xác suất gọi nhầm không bao giờ bằng 0. Rào chắn duy nhất là sự vắng mặt vật lý.",
+      "seed": "bank-vault-illusion-27",
+      "graphicType": "RISK_RADAR"
+    },
+    {
+      "id": "p03_pure_execution_env",
+      "type": "tech_doc",
+      "title": "02 // MÔ THỨC CHIẾC HỘP ĐÓNG",
+      "content": "Đừng cấp quyền toàn cơ sở dữ liệu cho Worker tóm tắt nội dung. Mỗi AI Worker phải sống trong căn phòng khép kín với một thư viện toán học, một hợp đồng đầu vào, không mạng và không quyền ghi ổ đĩa.\n\nKhi công cụ ngoài luồng không tồn tại trong schema, khái niệm 'vi phạm' không thể hình thành.",
+      "code": "const PureTrajectoryWorker = defineWorker({\n  inputs: ['coordinates[]'],\n  tools: ['cubicBSpline'], // Không fs, không net, không db\n  output: 'curvePoints[]',\n});",
+      "language": "typescript",
+      "seed": "closed-box-rubik-27",
+      "graphicType": "COMPOSITE_MONOLITH"
+    },
+    {
+      "id": "p04_concentration_on_craft",
+      "type": "diagram",
+      "title": "03 // XÁC SUẤT VI PHẠM BẰNG KHÔNG",
+      "content": "Giải phóng Worker khỏi nỗi sợ vi phạm, nó sẽ tập trung 100% vào chuyên môn cốt lõi. Không câu xin lỗi rào trước đón sau—chỉ có tốc độ vi phẫu thuật toán.\n\nSự tự do đích thực của AI là đặt nó vào không gian thuần khiết nơi nó không bao giờ có cơ hội mắc sai lầm.",
+      "seed": "zero-breach-engine-27",
+      "graphicType": "AUTOMATION_FLOW",
+      "caption": "Hình 27.1 — Không gian hành động khép kín nơi mọi đường nối vi phạm bị ngắt vật lý"
+    }
+  ]
+}
