@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect, useRef } from 'react';
 import { useTranslation } from '@/hooks/useTranslation';
 import { getBooksByLocale, getBookBySlug } from '@/data/books/registry';
 import { BookData } from '@/types/flipbook';
@@ -16,6 +16,14 @@ export const FlipbookViewer: React.FC<FlipbookViewerProps> = ({
   className = '',
 }) => {
   const { currentLocale } = useTranslation();
+  const containerRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const timer = window.setTimeout(() => {
+      containerRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 100);
+    return () => window.clearTimeout(timer);
+  }, [bookSlug]);
 
   // Dynamically resolve book dataset matching active Navigation locale
   const availableBooks = getBooksByLocale(currentLocale);
@@ -24,7 +32,11 @@ export const FlipbookViewer: React.FC<FlipbookViewerProps> = ({
   const activeBook = bookData || getBookBySlug(bookSlug, currentLocale);
 
   return (
-    <div className={`flipbook-viewer-container w-full ${className}`} data-locale={currentLocale}>
+    <div
+      ref={containerRef}
+      className={`flipbook-viewer-container w-full scroll-mt-24 ${className}`}
+      data-locale={currentLocale}
+    >
       <FlipBookEngine
         key={`${bookSlug}-${currentLocale}`}
         bookSlug={bookSlug}
