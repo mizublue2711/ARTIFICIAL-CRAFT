@@ -1,7 +1,7 @@
 # ============================================================================
 # ARTIFICIAL-CRAFT // SỔ HỘ KHẨU REPOSITORY (SSOT DIRECTORY TREE)
 # Generated automatically by: scripts/generate_repo_tree.py
-# Last Scan: 2026-12-01T15:49:52.231331+00:00
+# Last Scan: 2026-12-01T17:43:47.448066+00:00
 # ============================================================================
 
 ARTIFICIAL-CRAFT/
@@ -167,6 +167,7 @@ ARTIFICIAL-CRAFT/
 │   │   │   ├── Footer.tsx
 │   │   │   └── Navbar.tsx
 │   │   ├── showcase/
+│   │   │   ├── KeepsakeBannerSuiteWrapper.tsx
 │   │   │   └── ShowcaseProjectCard.tsx
 │   │   ├── studio/
 │   │   │   ├── templates/
@@ -432,6 +433,16 @@ ARTIFICIAL-CRAFT/
 │   │   ├── PlaygroundPage.tsx
 │   │   ├── Robotics.tsx
 │   │   └── ShowcasePage.tsx
+│   ├── sub_assemblies/
+│   │   └── banner-ui/
+│   │       └── banner-keepsake-suite/
+│   │           ├── banner-keepsake-suite.meta.json
+│   │           ├── contract-sample.json
+│   │           ├── index.js
+│   │           ├── locales.json
+│   │           ├── README.md
+│   │           ├── schema.json
+│   │           └── style.css
 │   ├── types/
 │   │   ├── craft-studio.ts
 │   │   ├── flipbook.ts
@@ -444,6 +455,7 @@ ARTIFICIAL-CRAFT/
 │   ├── index.ts
 │   ├── main.tsx
 │   └── vite-env.d.ts
+├── .capital-lock.json
 ├── .gitignore
 ├── AGENT.md
 ├── AGENT_FLIPBOOK_SPEC.md

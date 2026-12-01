@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import { ShowcaseProject } from '@/types/showcase';
 import { useTranslation } from '@/context/useLanguage';
 import { itemFadeUpVariants } from '@/components/motion/ScrollDirectorSection';
+import { KeepsakeBannerSuiteWrapper } from '@/components/showcase/KeepsakeBannerSuiteWrapper';
 import {
   Compass,
   Cpu,
@@ -180,103 +181,109 @@ export const ShowcaseProjectCard: React.FC<ShowcaseProjectCardProps> = ({ projec
 
         {/* Right Column (7 Cols): Interactive Media Stage (Sticky) */}
         <div className="lg:col-span-7 lg:sticky lg:top-28 self-start flex flex-col space-y-4">
-          {/* Primary Interactive Stage Viewport */}
-          <div className="relative aspect-video w-full bg-black border border-zinc-800 overflow-hidden flex items-center justify-center">
-            {/* Subtle Cybernetic CAD Background Grid (Behind Image at z-0) */}
-            <div
-              className="absolute inset-0 pointer-events-none opacity-20 z-0"
-              style={{
-                backgroundImage:
-                  'linear-gradient(to right, #00E5FF 1px, transparent 1px), linear-gradient(to bottom, #00E5FF 1px, transparent 1px)',
-                backgroundSize: '32px 32px',
-              }}
-            />
+          {project.bannerSuiteConfig ? (
+            <KeepsakeBannerSuiteWrapper config={project.bannerSuiteConfig} />
+          ) : (
+            <>
+              {/* Primary Interactive Stage Viewport */}
+              <div className="relative aspect-video w-full bg-black border border-zinc-800 overflow-hidden flex items-center justify-center">
+                {/* Subtle Cybernetic CAD Background Grid (Behind Image at z-0) */}
+                <div
+                  className="absolute inset-0 pointer-events-none opacity-20 z-0"
+                  style={{
+                    backgroundImage:
+                      'linear-gradient(to right, #00E5FF 1px, transparent 1px), linear-gradient(to bottom, #00E5FF 1px, transparent 1px)',
+                    backgroundSize: '32px 32px',
+                  }}
+                />
 
-            {activeMedia.type === 'youtube' ? (
-              <iframe
-                src={activeMedia.url}
-                title={`${title} Video Preview`}
-                className="relative z-10 w-full h-full border-0"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowFullScreen
-              />
-            ) : (
-              <img
-                src={activeMedia.url}
-                alt={`${title} Preview`}
-                className="relative z-10 w-full h-full object-contain transition-transform duration-500 hover:scale-[1.02]"
-                loading="lazy"
-              />
-            )}
-
-            {/* Image Counter Overlay */}
-            <div className="absolute top-2 right-2 pointer-events-none type-telemetry-tag font-bold bg-black/80 px-2.5 py-0.5 border border-zinc-800 z-20">
-              {activeMedia.type === 'youtube'
-                ? '[ VIDEO DEMO ]'
-                : `[ ${activeMedia.index + 1} / ${allImages.length} ]`}
-            </div>
-
-            {/* Viewport HUD Watermark */}
-            <div className="absolute bottom-2 left-2 pointer-events-none type-telemetry-tag text-zinc-400 bg-black/80 px-2 py-0.5 border border-zinc-800 z-20">
-              STAGE // {activeMedia.type === 'youtube' ? 'YOUTUBE_STREAM' : `PBR_TEXTURE_${activeMedia.index + 1}`}
-            </div>
-          </div>
-
-          {/* Interactive Thumbnails Rail */}
-          <div className="flex flex-wrap items-center gap-2 pt-3 border-t border-zinc-800/80">
-            {/* Optional YouTube Video Tab */}
-            {project.media.youtubeEmbedUrl && (
-              <button
-                type="button"
-                onClick={() =>
-                  setActiveMedia({
-                    type: 'youtube',
-                    url: project.media.youtubeEmbedUrl!,
-                    index: -1,
-                  })
-                }
-                className={`relative px-3 py-2 type-telemetry-tag font-bold flex items-center gap-1.5 border transition-all cursor-pointer ${
-                  activeMedia.type === 'youtube'
-                    ? 'border-[#00E5FF] bg-[#00E5FF]/20 text-[#00E5FF] shadow-[0_0_10px_rgba(0,229,255,0.3)]'
-                    : 'border-zinc-800 bg-zinc-950 text-zinc-400 hover:border-zinc-600 hover:text-white'
-                }`}
-              >
-                <Play className="w-3 h-3 text-[#00E5FF]" />
-                <span>VIDEO DEMO</span>
-              </button>
-            )}
-
-            {/* Image Thumbnails */}
-            {allImages.map((imgUrl, imgIdx) => {
-              const isActive = activeMedia.type === 'image' && activeMedia.url === imgUrl;
-              return (
-                <button
-                  key={`${project.id}-thumb-${imgIdx}`}
-                  type="button"
-                  onClick={() =>
-                    setActiveMedia({
-                      type: 'image',
-                      url: imgUrl,
-                      index: imgIdx,
-                    })
-                  }
-                  className={`relative w-16 h-12 border overflow-hidden transition-all cursor-pointer ${
-                    isActive
-                      ? 'border-[#00E5FF] shadow-[0_0_10px_rgba(0,229,255,0.4)] scale-105 z-10'
-                      : 'border-zinc-800 opacity-60 hover:opacity-100 hover:border-zinc-600'
-                  }`}
-                  aria-label={`Select media thumbnail ${imgIdx + 1}`}
-                >
+                {activeMedia.type === 'youtube' ? (
+                  <iframe
+                    src={activeMedia.url}
+                    title={`${title} Video Preview`}
+                    className="relative z-10 w-full h-full border-0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowFullScreen
+                  />
+                ) : (
                   <img
-                    src={imgUrl}
-                    alt={`Thumbnail ${imgIdx + 1}`}
-                    className="w-full h-full object-cover"
+                    src={activeMedia.url}
+                    alt={`${title} Preview`}
+                    className="relative z-10 w-full h-full object-contain transition-transform duration-500 hover:scale-[1.02]"
                     loading="lazy"
                   />
-                </button>
-              );
-            })}
-          </div>
+                )}
+
+                {/* Image Counter Overlay */}
+                <div className="absolute top-2 right-2 pointer-events-none type-telemetry-tag font-bold bg-black/80 px-2.5 py-0.5 border border-zinc-800 z-20">
+                  {activeMedia.type === 'youtube'
+                    ? '[ VIDEO DEMO ]'
+                    : `[ ${activeMedia.index + 1} / ${allImages.length} ]`}
+                </div>
+
+                {/* Viewport HUD Watermark */}
+                <div className="absolute bottom-2 left-2 pointer-events-none type-telemetry-tag text-zinc-400 bg-black/80 px-2 py-0.5 border border-zinc-800 z-20">
+                  STAGE // {activeMedia.type === 'youtube' ? 'YOUTUBE_STREAM' : `PBR_TEXTURE_${activeMedia.index + 1}`}
+                </div>
+              </div>
+
+              {/* Interactive Thumbnails Rail */}
+              <div className="flex flex-wrap items-center gap-2 pt-3 border-t border-zinc-800/80">
+                {/* Optional YouTube Video Tab */}
+                {project.media.youtubeEmbedUrl && (
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setActiveMedia({
+                        type: 'youtube',
+                        url: project.media.youtubeEmbedUrl!,
+                        index: -1,
+                      })
+                    }
+                    className={`relative px-3 py-2 type-telemetry-tag font-bold flex items-center gap-1.5 border transition-all cursor-pointer ${
+                      activeMedia.type === 'youtube'
+                        ? 'border-[#00E5FF] bg-[#00E5FF]/20 text-[#00E5FF] shadow-[0_0_10px_rgba(0,229,255,0.3)]'
+                        : 'border-zinc-800 bg-zinc-950 text-zinc-400 hover:border-zinc-600 hover:text-white'
+                    }`}
+                  >
+                    <Play className="w-3 h-3 text-[#00E5FF]" />
+                    <span>VIDEO DEMO</span>
+                  </button>
+                )}
+
+                {/* Image Thumbnails */}
+                {allImages.map((imgUrl, imgIdx) => {
+                  const isActive = activeMedia.type === 'image' && activeMedia.url === imgUrl;
+                  return (
+                    <button
+                      key={`${project.id}-thumb-${imgIdx}`}
+                      type="button"
+                      onClick={() =>
+                        setActiveMedia({
+                          type: 'image',
+                          url: imgUrl,
+                          index: imgIdx,
+                        })
+                      }
+                      className={`relative w-16 h-12 border overflow-hidden transition-all cursor-pointer ${
+                        isActive
+                          ? 'border-[#00E5FF] shadow-[0_0_10px_rgba(0,229,255,0.4)] scale-105 z-10'
+                          : 'border-zinc-800 opacity-60 hover:opacity-100 hover:border-zinc-600'
+                      }`}
+                      aria-label={`Select media thumbnail ${imgIdx + 1}`}
+                    >
+                      <img
+                        src={imgUrl}
+                        alt={`Thumbnail ${imgIdx + 1}`}
+                        className="w-full h-full object-cover"
+                        loading="lazy"
+                      />
+                    </button>
+                  );
+                })}
+              </div>
+            </>
+          )}
 
           {/* Docked Sticky Primary CTA Button: 45° Chisel Cut Corner */}
           <a

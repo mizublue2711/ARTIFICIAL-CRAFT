@@ -14,6 +14,27 @@
 
 import { ShowcaseProject } from '@/types/showcase';
 
+const bannerSuiteImages = [
+  '/assets/showcase/banner-xexymix.jpg',
+  '/assets/showcase/banner-meritz.jpg',
+  '/assets/showcase/banner-cosrx.jpg',
+  '/assets/showcase/banner-gsshop.jpg',
+];
+
+const bannerSuitePlacements = [
+  { id: 'story_9_16', label: 'Vertical Story (9:16)', width: 1080, height: 1920, aspectRatio: '9/16', fileWeight: '420KB' },
+  { id: 'portrait_4_5', label: 'Social Feed Portrait (4:5)', width: 1080, height: 1350, aspectRatio: '4/5', fileWeight: '380KB' },
+  { id: 'feed_4_5_compact', label: 'Compact Feed (4:5)', width: 800, height: 1000, aspectRatio: '4/5', fileWeight: '290KB' },
+  { id: 'display_4_5', label: 'Display Ad (4:5)', width: 960, height: 1200, aspectRatio: '4/5', fileWeight: '310KB' },
+  { id: 'square_1_1', label: 'Square Display (1:1)', width: 1080, height: 1080, aspectRatio: '1/1', fileWeight: '340KB' },
+  { id: 'square_1_1_alt', label: 'Market Square (1:1)', width: 1200, height: 1200, aspectRatio: '1/1', fileWeight: '395KB' },
+  { id: 'landscape_191_1', label: 'Landscape Hero (1.91:1)', width: 1200, height: 628, aspectRatio: '1.91/1', fileWeight: '320KB' },
+  { id: 'banner_wide_223_1', label: 'Wide Billboard (2.23:1)', width: 1250, height: 560, aspectRatio: '2.23/1', fileWeight: '350KB' },
+  { id: 'thumb_3_2', label: 'Display Thumbnail (3:2)', width: 600, height: 400, aspectRatio: '3/2', fileWeight: '180KB' },
+  { id: 'banner_header_4_1', label: 'Header Ribbon (4:1)', width: 1200, height: 300, aspectRatio: '4/1', fileWeight: '190KB' },
+  { id: 'micro_card', label: 'Micro Widget', width: 314, height: 300, aspectRatio: '1/1', fileWeight: '95KB' },
+];
+
 export const SHOWCASE_PROJECTS: ShowcaseProject[] = [
   {
     "id": "auto-banner-engine",
@@ -44,6 +65,19 @@ export const SHOWCASE_PROJECTS: ShowcaseProject[] = [
         "/assets/showcase/banner-cosrx.jpg",
         "/assets/showcase/banner-gsshop.jpg"
       ]
+    },
+    "bannerSuiteConfig": {
+      "lang": "en",
+      "tabLabel": "AUTO-BANNER ENGINE // ADAPTIVE 11 RATIOS",
+      "resolveAssetPath": (assetPath: string) => assetPath,
+      "items": bannerSuitePlacements.map((placement, index) => ({
+        ...placement,
+        previewUrl: bannerSuiteImages[index % bannerSuiteImages.length],
+        specs: {
+          fileWeight: placement.fileWeight,
+          safeZonePassed: true
+        }
+      }))
     },
     "links": {
       "liveUrl": "https://auto-banner-engine.artificialcraft.space/"
