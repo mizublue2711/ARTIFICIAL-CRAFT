@@ -285,7 +285,7 @@ export const ShowcaseProjectCard: React.FC<ShowcaseProjectCardProps> = ({ projec
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center gap-3 w-full py-3.5 bg-[#00E5FF] hover:bg-white type-telemetry-tag font-bold text-black transition-all duration-300 shadow-[0_0_20px_rgba(0,229,255,0.4)] [clip-path:polygon(0_0,calc(100%-10px)_0,100%_10px,100%_100%,0_100%)] group cursor-pointer"
           >
-            <span>{showcaseI18n?.launchLiveApp || 'Launch 3D WebApp ↗'}</span>
+            <span>{project.ctaLabel || showcaseI18n?.launchLiveApp || 'Launch 3D WebApp ↗'}</span>
             <ExternalLink className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
           </a>
         </div>

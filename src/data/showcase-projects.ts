@@ -3,17 +3,53 @@
  * Generated from Framer_Export_Work_populated.csv with zero-trust type safety
  * 
  * Order Rule: Strict Reverse-Chronological Showcase Order
- * - Index 0: puffy-3d-creative-engine (Puffy 3D Showroom & Creative Engine) -> https://enter-to-dream.artificialcraft.space/
- * - Index 1: vibepath-gps-3d-map-pipeline (VibePath Multi-Tab Studio Platform) -> https://vibepath.artificialcraft.space/
- * - Index 2: video-as-code-remotion-pipeline (Video-as-Code Engine - Remotion) -> https://auto-video-engine.artificialcraft.space/
- * - Index 3: spatial-uiux-tactical-cad-systems (3D Data Metropolis) -> https://metropolis.artificialcraft.space/
- * - Index 4: robotics-factory-3d (Robotics 3D Factory) -> https://artificialcraft.space/robotics
+ * - Index 0: auto-banner-engine (Auto-Banner Engine // Meritz & Xexymix) -> https://auto-banner-engine.artificialcraft.space/
+ * - Index 1: puffy-3d-creative-engine (Puffy 3D Showroom & Creative Engine) -> https://enter-to-dream.artificialcraft.space/
+ * - Index 2: vibepath-gps-3d-map-pipeline (VibePath Multi-Tab Studio Platform) -> https://vibepath.artificialcraft.space/
+ * - Index 3: video-as-code-remotion-pipeline (Video-as-Code Engine - Remotion) -> https://auto-video-engine.artificialcraft.space/
+ * - Index 4: spatial-uiux-tactical-cad-systems (3D Data Metropolis) -> https://metropolis.artificialcraft.space/
+ * - Index 5: robotics-factory-3d (Robotics 3D Factory) -> https://artificialcraft.space/robotics
  * Non-core projects hidden from public feed: project-98, australia-experiences, the-growth-agency.
  */
 
 import { ShowcaseProject } from '@/types/showcase';
 
 export const SHOWCASE_PROJECTS: ShowcaseProject[] = [
+  {
+    "id": "auto-banner-engine",
+    "title": "AUTO-BANNER ENGINE // MERITZ & XEXYMIX",
+    "tags": [
+      "Meritz",
+      "Xexymix",
+      "COSRX",
+      "GS SHOP",
+      "PSD Compositor",
+      "Multi-Ratio"
+    ],
+    "dateText": "Dec 2026",
+    "impressiveMetric": "Four-brand banner pipeline for Meritz, Xexymix, COSRX, and GS SHOP; 15/15 QA rules passed; <0.5% anti-plastic specular; PSD + JPG exports.",
+    "about": "Automated multi-placement banner generation engine producing print-ready PSD & Web JPGs with 0% AI hallucination and 100% brand palette purity.",
+    "contextObstacle": "Producing campaign banners across multiple placements requires consistent layout stepping, export quality, and brand palette accuracy across every ratio.",
+    "technicalObstacle": "The pipeline must automate multi-ratio composition and Photoshop-compatible PSD generation while keeping quality checks deterministic and avoiding watermark or palette drift.",
+    "coreSolution": "Built a deterministic multi-ratio banner engine with automated layout stepping, Photoshop AST generation, production-grade export, and QA telemetry.",
+    "behindTheScenes": {
+      "strategicAngle": "Automate multi-placement banner production for Meritz and Xexymix while preserving each brand's palette.",
+      "technicalAngle": "Use Node.js, Canvas AST, and automated layout stepping to generate Photoshop PSD compositions across multiple ratios.",
+      "deliverableAngle": "Deliver print-ready PSD and Web JPG exports with 15/15 QA rules passed and anti-plastic specular below 0.5%."
+    },
+    "media": {
+      "heroBannerUrl": "/assets/showcase/banner-meritz.jpg",
+      "featureImages": [
+        "/assets/showcase/banner-xexymix.jpg",
+        "/assets/showcase/banner-cosrx.jpg",
+        "/assets/showcase/banner-gsshop.jpg"
+      ]
+    },
+    "links": {
+      "liveUrl": "https://auto-banner-engine.artificialcraft.space/"
+    },
+    "ctaLabel": "LIVE SANDBOX ↗"
+  },
   {
     "id": "puffy-3d-creative-engine",
     "title": "Puffy 3D Showroom & Creative Engine",

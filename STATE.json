@@ -1,0 +1,41 @@
+{
+  "$schema": "./site-configs/state-schema.json",
+  "project": "ARTIFICIAL-CRAFT",
+  "version": "2.4.0",
+  "last_updated": "2026-12-01T13:51:26Z",
+  "active_worker": "Copilot SDK (AI Assistant)",
+  "current_phase": {
+    "phase_id": "PHASE_04_GOVERNANCE",
+    "name": "Repo Structure Immunization & Context Retention",
+    "status": "COMPLETE",
+    "started_at": "2026-12-01T13:51:26Z"
+  },
+  "active_task": {
+    "task_id": "TASK_GOV_01",
+    "title": "Establish TREE.txt & Pre-commit Whitelist Barrier",
+    "target_files": [
+      "TREE.txt",
+      "STATE.json",
+      "scripts/generate_repo_tree.py",
+      ".git/hooks/pre-commit"
+    ],
+    "status": "DONE"
+  },
+  "pending_approvals": [
+    {
+      "id": "APPR_01",
+      "description": "Approve Strict Root Whitelist Policy in pre-commit hook",
+      "status": "PENDING_USER_REVIEW"
+    }
+  ],
+  "verification_gates": {
+    "typescript_no_emit": "PASSED_0_ERRORS",
+    "sanity_suite": "PASSED_5_GATES",
+    "root_whitelist": "ACTIVE"
+  },
+  "last_successful_commit": {
+    "hash": "4ef3599ca84d884c037366ef1abc8fd8819bba9c",
+    "message": "fix(flipbook): show newest books first and scroll reader into view",
+    "timestamp": "2026-11-29T13:43:09+07:00"
+  }
+}

@@ -36,6 +36,7 @@ export interface ShowcaseProject {
   behindTheScenes: ProjectBehindTheScenes;
   media: ProjectMedia;
   links: ProjectLinks;
+  ctaLabel?: string;
   hidden?: boolean;
 }
 

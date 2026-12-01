@@ -1,0 +1,465 @@
+# ============================================================================
+# ARTIFICIAL-CRAFT // SỔ HỘ KHẨU REPOSITORY (SSOT DIRECTORY TREE)
+# Generated automatically by: scripts/generate_repo_tree.py
+# Last Scan: 2026-12-01T15:49:52.231331+00:00
+# ============================================================================
+
+ARTIFICIAL-CRAFT/
+├── .wrangler/
+│   └── tmp/
+├── assets/
+│   └── audio/
+│       └── Signal at Zero_ mizu2711.mp3
+├── docs/
+│   ├── ### Executive Summary & Live Homepage Topology.md
+│   ├── ARCHITECTURE_HANDOVER.md
+│   ├── Framer_Export_Work_populated.csv
+│   ├── GCP_CLOUDRUN_PARALLEL_RENDER.md
+│   └── SYSTEM_ARCHITECTURE_MAP.md
+├── drafts/
+│   ├── 2026-10-29-manual-hybrid-automation.md
+│   ├── an-architecture-manifesto-flipbook-drafts.md
+│   ├── jules-3d-webapp-case-study-flipbook-drafts.md
+│   ├── jules-data-metropolis-flipbook-drafts.md
+│   ├── jules-robotics-flipbook-drafts.md
+│   ├── jules-studio-configurator-flipbook-drafts.md
+│   ├── jules-technology-library-drafts.md
+│   ├── jules-vibepath-flipbook-drafts.md
+│   ├── master-flipbook-registry-guide-v2.md
+│   └── master-flipbook-registry-guide.md
+├── public/
+│   ├── assets/
+│   │   └── showcase/
+│   │       ├── banner-cosrx.jpg
+│   │       ├── banner-gsshop.jpg
+│   │       ├── banner-meritz.jpg
+│   │       └── banner-xexymix.jpg
+│   ├── favicon.ico
+│   └── favicon.svg
+├── scripts/
+│   ├── generate_repo_tree.py
+│   └── test-architecture-sanity.mjs
+├── site-configs/
+│   ├── artificial-craft.json
+│   ├── jules-memorial-preset.json
+│   ├── motion-rules.json
+│   └── template-schema.json
+├── src/
+│   ├── app/
+│   │   ├── about/
+│   │   │   └── page.tsx
+│   │   ├── api/
+│   │   │   ├── craft/
+│   │   │   │   └── generate/
+│   │   │   │       └── route.ts
+│   │   │   └── render/
+│   │   │       └── route.ts
+│   │   ├── playground/
+│   │   │   └── page.tsx
+│   │   ├── robotics/
+│   │   │   └── page.tsx
+│   │   ├── studio/
+│   │   │   └── page.tsx
+│   │   ├── layout.tsx
+│   │   └── page.tsx
+│   ├── components/
+│   │   ├── about/
+│   │   │   └── AboutClient.tsx
+│   │   ├── flipbook/
+│   │   │   ├── blocks/
+│   │   │   │   ├── CoverBlock.tsx
+│   │   │   │   ├── DiagramBlock.tsx
+│   │   │   │   ├── InteractiveBlock.tsx
+│   │   │   │   └── TechDocBlock.tsx
+│   │   │   ├── illustrations/
+│   │   │   │   ├── AutomationFlow.tsx
+│   │   │   │   ├── CandlestickStream.tsx
+│   │   │   │   ├── CompositeMonolith.tsx
+│   │   │   │   ├── DataPipelineMatrix.tsx
+│   │   │   │   ├── DigitalBranchingTree.tsx
+│   │   │   │   ├── ExecutivePortrait.tsx
+│   │   │   │   ├── FluidNoiseField.tsx
+│   │   │   │   ├── GeoSpatialMap.tsx
+│   │   │   │   ├── GlobalGeoNodes.tsx
+│   │   │   │   ├── GraphicRenderer.tsx
+│   │   │   │   ├── PerspectiveTunnel.tsx
+│   │   │   │   ├── PortfolioAllocator.tsx
+│   │   │   │   ├── RemotionTimeline.tsx
+│   │   │   │   ├── RiskRadar.tsx
+│   │   │   │   ├── WaterfallFlow.tsx
+│   │   │   │   └── WebmCaptureDock.tsx
+│   │   │   ├── FlipBookEngine.tsx
+│   │   │   └── FlipbookViewer.tsx
+│   │   ├── home/
+│   │   │   ├── AgentWorkbenchTopology.tsx
+│   │   │   ├── AutomationCockpit.tsx
+│   │   │   ├── HeadlessSwarmSection.tsx
+│   │   │   ├── HeroHeadlineStage.tsx
+│   │   │   ├── PylonIllustrationStage.tsx
+│   │   │   ├── WorkflowCarousel3D.tsx
+│   │   │   └── WorkflowSvgCanvas.tsx
+│   │   ├── logos/
+│   │   │   └── ArtificialCraftLogo.tsx
+│   │   ├── motion/
+│   │   │   ├── perspective-card/
+│   │   │   │   ├── entry.ts
+│   │   │   │   ├── index.ts
+│   │   │   │   └── PerspectiveCard.tsx
+│   │   │   ├── text-reveal/
+│   │   │   │   ├── entry.ts
+│   │   │   │   ├── index.ts
+│   │   │   │   └── TextReveal.tsx
+│   │   │   ├── viewport-stage/
+│   │   │   │   ├── entry.ts
+│   │   │   │   ├── index.ts
+│   │   │   │   └── ViewportStage.tsx
+│   │   │   ├── ExpandingAccordionGrid.tsx
+│   │   │   ├── index.ts
+│   │   │   ├── MacroLayer.tsx
+│   │   │   ├── PreloaderStage.tsx
+│   │   │   ├── registry.ts
+│   │   │   ├── ScrollDirectorSection.tsx
+│   │   │   ├── StandaloneLabSection.tsx
+│   │   │   ├── StickyStackContainer.tsx
+│   │   │   └── TelemetryMiniDock.tsx
+│   │   ├── playground/
+│   │   │   ├── nodes/
+│   │   │   │   ├── index.ts
+│   │   │   │   ├── Node01ProceduralEngine.tsx
+│   │   │   │   ├── Node02RemotionStudio.tsx
+│   │   │   │   ├── Node03BannerStudio.tsx
+│   │   │   │   ├── Node04MekongCad.tsx
+│   │   │   │   └── Node05ManufacturingFactory.tsx
+│   │   │   ├── BannerStudio.tsx
+│   │   │   ├── CsvDataVisualizer.tsx
+│   │   │   ├── InteractiveNodeMatrix.tsx
+│   │   │   ├── JulesMemorialNode.tsx
+│   │   │   ├── Monolith3DNode.tsx
+│   │   │   ├── PlugAndPlaySandbox.tsx
+│   │   │   ├── RenderProgressModal.tsx
+│   │   │   ├── ShareEmbedModal.tsx
+│   │   │   └── VideoShowcase.tsx
+│   │   ├── robotics/
+│   │   │   ├── 3d/
+│   │   │   │   ├── BTreeDiskIndex3D.tsx
+│   │   │   │   ├── index.ts
+│   │   │   │   ├── KinematicDifferentialGearbox3D.tsx
+│   │   │   │   ├── LiquidSteelFoundry3D.tsx
+│   │   │   │   ├── MailRopewayTcp3D.tsx
+│   │   │   │   ├── OpticalBenchInterferometer3D.tsx
+│   │   │   │   ├── PneumaticLetterA3D.tsx
+│   │   │   │   ├── PointCloudCanvas.tsx
+│   │   │   │   ├── PowerStationGenerator3D.tsx
+│   │   │   │   ├── RimLightStudio3D.tsx
+│   │   │   │   ├── RobotArmScene.tsx
+│   │   │   │   ├── RollsRoyceTrent9703D.tsx
+│   │   │   │   ├── TurbofanJetEngine3D.tsx
+│   │   │   │   └── VDM80ActuatorJoint3D.tsx
+│   │   │   ├── hud/
+│   │   │   │   ├── ComponentBlueprintModal.tsx
+│   │   │   │   ├── ExplodedControlDock.tsx
+│   │   │   │   └── TopTelemetryBar.tsx
+│   │   │   ├── sections/
+│   │   │   │   ├── BentoRoboticsEcosystem.tsx
+│   │   │   │   ├── DataFactorySection.tsx
+│   │   │   │   ├── HeroSection.tsx
+│   │   │   │   └── SpecsAndSandboxSection.tsx
+│   │   │   ├── Footer.tsx
+│   │   │   └── Navbar.tsx
+│   │   ├── showcase/
+│   │   │   └── ShowcaseProjectCard.tsx
+│   │   ├── studio/
+│   │   │   ├── templates/
+│   │   │   │   ├── constants.ts
+│   │   │   │   ├── CourtyardEnvironment.ts
+│   │   │   │   ├── DigitalPlumbingSwarm.css
+│   │   │   │   ├── DigitalPlumbingSwarm.tsx
+│   │   │   │   ├── PlumbingModules.ts
+│   │   │   │   ├── proceduralTextures.ts
+│   │   │   │   ├── soundEngine.ts
+│   │   │   │   ├── TerminalHUD.ts
+│   │   │   │   └── types.ts
+│   │   │   ├── CraftStudioConfigurator.tsx
+│   │   │   └── registry.ts
+│   │   ├── utilities/
+│   │   │   ├── EmbedWidgetModal.tsx
+│   │   │   └── ExportArtifactEngine.tsx
+│   │   ├── ArtificialCraftScene.tsx
+│   │   ├── BackToTop.tsx
+│   │   ├── BatchProductionModal.tsx
+│   │   ├── BentoGrid.tsx
+│   │   ├── BlueprintLibrary.tsx
+│   │   ├── BrutalistLogo.tsx
+│   │   ├── CraftStudioConfigurator.tsx
+│   │   ├── DynamicSectionRenderer.tsx
+│   │   ├── ExistentialBlackbox.tsx
+│   │   ├── Experts.tsx
+│   │   ├── Footer.tsx
+│   │   ├── GenerativeVisual.tsx
+│   │   ├── Hero.tsx
+│   │   ├── JulesMemorialModal.tsx
+│   │   ├── LanguageToggle.tsx
+│   │   ├── Nav.tsx
+│   │   ├── Navbar.tsx
+│   │   ├── ParticleCanvas.tsx
+│   │   ├── PlaygroundStage.tsx
+│   │   └── ThreeHookCanvas.tsx
+│   ├── context/
+│   │   ├── LanguageContext.tsx
+│   │   ├── translations.ts
+│   │   └── useLanguage.ts
+│   ├── core/
+│   │   ├── monolith-engine/
+│   │   │   ├── src/
+│   │   │   │   ├── audio/
+│   │   │   │   │   └── Synthesizer.ts
+│   │   │   │   ├── components/
+│   │   │   │   │   ├── BrandDossierModal.tsx
+│   │   │   │   │   ├── ControlDock.tsx
+│   │   │   │   │   └── ViewportOverlay.tsx
+│   │   │   │   ├── three/
+│   │   │   │   │   ├── acts/
+│   │   │   │   │   │   ├── Act1FluidNoise.ts
+│   │   │   │   │   │   ├── Act2GlassmorphicAssembly.ts
+│   │   │   │   │   │   ├── Act3MatrixPrecision.ts
+│   │   │   │   │   │   ├── Act4HyperspaceTunnel.ts
+│   │   │   │   │   │   └── Act5PlexusNetwork.ts
+│   │   │   │   │   ├── monolithModel.ts
+│   │   │   │   │   ├── proceduralTextures.ts
+│   │   │   │   │   └── SceneController.ts
+│   │   │   │   ├── utils/
+│   │   │   │   │   └── videoRecorder.ts
+│   │   │   │   ├── App.tsx
+│   │   │   │   ├── index.css
+│   │   │   │   └── main.tsx
+│   │   │   ├── .env.example
+│   │   │   ├── .gitignore
+│   │   │   ├── bun.lock
+│   │   │   ├── index.html
+│   │   │   ├── metadata.json
+│   │   │   ├── package.json
+│   │   │   ├── tsconfig.json
+│   │   │   └── vite.config.ts
+│   │   ├── GenerativeVisual.tsx
+│   │   └── registry.ts
+│   ├── data/
+│   │   ├── books/
+│   │   │   ├── en/
+│   │   │   │   ├── book-01-jules-architect.json
+│   │   │   │   ├── book-02-digital-plumbing.json
+│   │   │   │   ├── book-03-dify-n8n-migration.json
+│   │   │   │   ├── book-04-studio-configurator.json
+│   │   │   │   ├── book-05-3d-data-metropolis.json
+│   │   │   │   ├── book-06-tactile-reticle-cad.json
+│   │   │   │   ├── book-07-linkedin-banner-engine.json
+│   │   │   │   ├── book-08-multi-agent-swarm.json
+│   │   │   │   ├── book-09-flipbook-spec.json
+│   │   │   │   ├── book-10-3d-data-metropolis.json
+│   │   │   │   ├── book-11-cybernetic-swiss-brutalism.json
+│   │   │   │   ├── book-12-3d-perspective-tunnel.json
+│   │   │   │   ├── book-13-composite-monolith-kinematics.json
+│   │   │   │   ├── book-14-client-side-webm-exporter.json
+│   │   │   │   ├── index.ts
+│   │   │   │   ├── manual-sample-architecture.json
+│   │   │   │   ├── tech-lib-19-vibepath-4stage-flight.json
+│   │   │   │   ├── tech-lib-20-vibepath-bspline-polygon.json
+│   │   │   │   ├── tech-lib-21-vibepath-nle-assets.json
+│   │   │   │   ├── tech-lib-26-restrict-by-architecture.json
+│   │   │   │   ├── tech-lib-27-action-space-scoping.json
+│   │   │   │   ├── tech-lib-28-phase-polarized-interaction.json
+│   │   │   │   └── tech-lib-29-tri-node-qa-manifesto.json
+│   │   │   ├── vi/
+│   │   │   │   ├── book-01-jules-architect.json
+│   │   │   │   ├── book-02-digital-plumbing.json
+│   │   │   │   ├── book-03-dify-n8n-migration.json
+│   │   │   │   ├── book-04-studio-configurator.json
+│   │   │   │   ├── book-05-3d-data-metropolis.json
+│   │   │   │   ├── book-06-tactile-reticle-cad.json
+│   │   │   │   ├── book-07-linkedin-banner-engine.json
+│   │   │   │   ├── book-08-multi-agent-swarm.json
+│   │   │   │   ├── book-09-flipbook-spec.json
+│   │   │   │   ├── book-10-3d-data-metropolis.json
+│   │   │   │   ├── book-11-cybernetic-swiss-brutalism.json
+│   │   │   │   ├── book-12-3d-perspective-tunnel.json
+│   │   │   │   ├── book-13-composite-monolith-kinematics.json
+│   │   │   │   ├── book-14-client-side-webm-exporter.json
+│   │   │   │   ├── index.ts
+│   │   │   │   ├── manual-sample-architecture.json
+│   │   │   │   ├── tech-lib-19-vibepath-4stage-flight.json
+│   │   │   │   ├── tech-lib-20-vibepath-bspline-polygon.json
+│   │   │   │   ├── tech-lib-21-vibepath-nle-assets.json
+│   │   │   │   ├── tech-lib-26-restrict-by-architecture.json
+│   │   │   │   ├── tech-lib-27-action-space-scoping.json
+│   │   │   │   ├── tech-lib-28-phase-polarized-interaction.json
+│   │   │   │   └── tech-lib-29-tri-node-qa-manifesto.json
+│   │   │   ├── manual-hybrid-ai-automation.json
+│   │   │   ├── manual-sample-architecture.json
+│   │   │   ├── registry.ts
+│   │   │   ├── tech-lib-01-dify-n8n-hybrid.json
+│   │   │   ├── tech-lib-02-video-as-code.json
+│   │   │   ├── tech-lib-03-ffmpeg-heavy-lifter.json
+│   │   │   ├── tech-lib-04-brutalist-generative-seed.json
+│   │   │   ├── tech-lib-05-fail-fast-zod-guardrails.json
+│   │   │   ├── tech-lib-06-robotics-factory-3d.json
+│   │   │   ├── tech-lib-07-spatial-point-cloud-ai.json
+│   │   │   ├── tech-lib-08-studio-configurator-ast.json
+│   │   │   ├── tech-lib-09-brutalism-iframe-sandbox.json
+│   │   │   ├── tech-lib-10-3d-data-metropolis.json
+│   │   │   ├── tech-lib-11-cybernetic-swiss-brutalism.json
+│   │   │   ├── tech-lib-12-3d-perspective-tunnel.json
+│   │   │   ├── tech-lib-13-composite-monolith-kinematics.json
+│   │   │   ├── tech-lib-14-client-side-webm-exporter.json
+│   │   │   ├── tech-lib-19-vibepath-4stage-flight.json
+│   │   │   ├── tech-lib-20-vibepath-bspline-polygon.json
+│   │   │   └── tech-lib-21-vibepath-nle-assets.json
+│   │   ├── dal/
+│   │   │   ├── index.ts
+│   │   │   └── registry.ts
+│   │   ├── presets/
+│   │   │   ├── digital-plumbing-swarm.json
+│   │   │   └── registry.ts
+│   │   ├── schemas/
+│   │   │   └── workflow.schema.ts
+│   │   ├── index.ts
+│   │   ├── pipeline-blueprints.json
+│   │   ├── robotAssembly.ts
+│   │   ├── showcase-blueprints.json
+│   │   └── showcase-projects.ts
+│   ├── hooks/
+│   │   ├── useInViewport.ts
+│   │   └── useTranslation.ts
+│   ├── lib/
+│   │   ├── video-engine/
+│   │   │   ├── components/
+│   │   │   │   ├── 3d/
+│   │   │   │   │   ├── AppMockup3D.tsx
+│   │   │   │   │   ├── ChiralDoubleHelixMatrix3D.tsx
+│   │   │   │   │   ├── ChronoGeodesicDomeAssembly3D.tsx
+│   │   │   │   │   ├── GimbalConcentricRings3D.tsx
+│   │   │   │   │   ├── GyroidLatticeMatrix3D.tsx
+│   │   │   │   │   ├── HyperbolicLatticeCage.tsx
+│   │   │   │   │   ├── index.ts
+│   │   │   │   │   ├── IsometricMatrix3D.tsx
+│   │   │   │   │   ├── IsometricTesseractHypercube3D.tsx
+│   │   │   │   │   ├── KeplerHarmonicOrbital3D.tsx
+│   │   │   │   │   ├── LogarithmicSpiral3D.tsx
+│   │   │   │   │   ├── MeshViewportSequence.tsx
+│   │   │   │   │   ├── MobiusLatticeMatrix3D.tsx
+│   │   │   │   │   ├── NestedPlatonicSolids3D.tsx
+│   │   │   │   │   ├── OrigamiPolyhedronMorph.tsx
+│   │   │   │   │   ├── PneumaticDataPipeline3D.tsx
+│   │   │   │   │   ├── QuantumEscapementClock3D.tsx
+│   │   │   │   │   ├── RubikCube3D.tsx
+│   │   │   │   │   └── TokamakReactorCore3D.tsx
+│   │   │   │   ├── backgrounds/
+│   │   │   │   │   ├── AnomalousNoiseField.tsx
+│   │   │   │   │   ├── CyberneticHUDLayer.tsx
+│   │   │   │   │   ├── CyberpunkMatrixBg.tsx
+│   │   │   │   │   ├── HolographicBlueprintBg.tsx
+│   │   │   │   │   ├── HyperdriveGridBg.tsx
+│   │   │   │   │   ├── index.ts
+│   │   │   │   │   ├── IsometricGridBg.tsx
+│   │   │   │   │   ├── ParticleTunnelBg.tsx
+│   │   │   │   │   ├── QuantumWaveformBg.tsx
+│   │   │   │   │   ├── SwissGridHUD.tsx
+│   │   │   │   │   └── VolumetricFogHUD.tsx
+│   │   │   │   ├── parametric/
+│   │   │   │   │   ├── BentoGrid3DEngine.tsx
+│   │   │   │   │   ├── ContinuousMarqueeEngine.tsx
+│   │   │   │   │   ├── FibonacciSpiralEngine.tsx
+│   │   │   │   │   ├── KineticTypographyEngine.tsx
+│   │   │   │   │   ├── LaserScanBorderEngine.tsx
+│   │   │   │   │   ├── ParametricCircleEngine.tsx
+│   │   │   │   │   ├── PostProcessingPipeline.tsx
+│   │   │   │   │   ├── SubmeshMorphEngine.tsx
+│   │   │   │   │   └── VelocityBlurEngine.tsx
+│   │   │   │   ├── ui/
+│   │   │   │   │   ├── BentoGrid3D.tsx
+│   │   │   │   │   ├── DualEngineCard.tsx
+│   │   │   │   │   ├── KineticTypography.tsx
+│   │   │   │   │   ├── MacCodeEditor.tsx
+│   │   │   │   │   ├── MarqueeTicker.tsx
+│   │   │   │   │   ├── MetricBadge.tsx
+│   │   │   │   │   └── ThemeColorProvider.tsx
+│   │   │   │   ├── AppMockup3D.tsx
+│   │   │   │   ├── BentoGrid3D.tsx
+│   │   │   │   ├── CraftStudioVideoComposition.tsx
+│   │   │   │   ├── DualEngineCard.tsx
+│   │   │   │   ├── index.ts
+│   │   │   │   ├── IsometricMatrix3D.tsx
+│   │   │   │   ├── KineticTypography.tsx
+│   │   │   │   ├── LegoVideoOrchestrator.tsx
+│   │   │   │   ├── LogarithmicSpiral3D.tsx
+│   │   │   │   ├── MacCodeEditor.tsx
+│   │   │   │   ├── MarqueeTicker.tsx
+│   │   │   │   ├── MasterDirectorScene.tsx
+│   │   │   │   ├── MetricBadge.tsx
+│   │   │   │   ├── PlaygroundStage.tsx
+│   │   │   │   ├── RubikCube3D.tsx
+│   │   │   │   ├── SwissGridBackground.tsx
+│   │   │   │   └── SwissHudOverlay.tsx
+│   │   │   ├── hooks/
+│   │   │   │   └── usePlaygroundUrlSync.ts
+│   │   │   ├── presets/
+│   │   │   │   └── registry.ts
+│   │   │   ├── robotics/
+│   │   │   │   └── audio.ts
+│   │   │   ├── store/
+│   │   │   │   └── usePlaygroundStore.ts
+│   │   │   ├── types/
+│   │   │   │   ├── motion-schema.ts
+│   │   │   │   ├── playground.ts
+│   │   │   │   └── presets.ts
+│   │   │   └── TileJulesOctopusMatrix.ts
+│   │   ├── data.ts
+│   │   ├── mekongService.ts
+│   │   ├── next-server-shim.ts
+│   │   ├── sanitizer.ts
+│   │   ├── studioAstGenerator.ts
+│   │   ├── usePlaygroundStore.ts
+│   │   ├── zod-shim.ts
+│   │   └── zustand-shim.ts
+│   ├── locales/
+│   │   ├── showcase.en.ts
+│   │   ├── showcase.vi.ts
+│   │   └── translations.ts
+│   ├── pages/
+│   │   ├── DocsArchitecture.tsx
+│   │   ├── FlipbookReader.tsx
+│   │   ├── Home.tsx
+│   │   ├── Library.tsx
+│   │   ├── Playground.tsx
+│   │   ├── PlaygroundPage.tsx
+│   │   ├── Robotics.tsx
+│   │   └── ShowcasePage.tsx
+│   ├── types/
+│   │   ├── craft-studio.ts
+│   │   ├── flipbook.ts
+│   │   ├── preset.ts
+│   │   ├── showcase.ts
+│   │   ├── studioConfig.ts
+│   │   └── telemetry.ts
+│   ├── App.tsx
+│   ├── index.css
+│   ├── index.ts
+│   ├── main.tsx
+│   └── vite-env.d.ts
+├── .gitignore
+├── AGENT.md
+├── AGENT_FLIPBOOK_SPEC.md
+├── eslint.config.js
+├── index.html
+├── motion-rules.json
+├── package-lock.json
+├── package.json
+├── postcss.config.js
+├── README.md
+├── STATE.json
+├── tailwind.config.js
+├── TREE.txt
+├── tsconfig.app.json
+├── tsconfig.json
+├── tsconfig.node.json
+├── ui_ux_design_system_protocol.md
+├── vite.config.ts
+└── wrangler.json
