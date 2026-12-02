@@ -1,7 +1,7 @@
 import React, { useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { Box, Film, Image, BarChart3, Cpu, Layers, ChevronRight } from 'lucide-react';
+import { Box, Film, Image, Package, Cpu, Layers, ChevronRight } from 'lucide-react';
 import { useTranslation } from '@/context/useLanguage';
 import { UniversalComponentProps } from '@/types/preset';
 import { itemFadeUpVariants } from '@/components/motion/ScrollDirectorSection';
@@ -160,16 +160,16 @@ export const InteractiveNodeMatrix: React.FC<UniversalComponentProps> = ({
     {
       id: '04',
       index: '04',
-      spineLabel: '04 // MEKONG CAD',
-      title: t('node04Title'),
-      slaBadge: '[ 60 FPS DETERMINISTIC ]',
-      statusBadge: 'LIVE DATA',
-      description: t('node04Desc'),
-      techStack: ['PapaParse', 'CKAN API', 'Line Art', 'Waveform Visualizer'],
-      icon: BarChart3,
-      ctaLabel: t('btnOpenNode04'),
-      href: '/playground?tab=node-04',
-      isExternal: false,
+      spineLabel: '04 // PACKAGING FOUNDRY',
+      title: 'PACKAGING FOUNDRY // 3D ORIGAMI',
+      slaBadge: '[ 360° FOLD KINEMATICS // 60 FPS ]',
+      statusBadge: '3D ORIGAMI CAD',
+      description: 'Parametric 3D evaluation webapp for automated packaging pipelines: inspect 2D flat diecut sheets, experience 360° interactive fold kinematics with Kraft & Glossy shaders, and export showcase video recordings.',
+      techStack: ['2D Diecut CAD', '3D Origami Physics', 'Kraft Corrugated', 'Glossy Coating'],
+      icon: Package,
+      ctaLabel: 'LAUNCH 3D FOUNDRY ↗',
+      href: 'https://automated-packaging-foundry.artificialcraft.space/',
+      isExternal: true,
       accentColor: '#00E5FF',
       artVariant: 'cad',
     },

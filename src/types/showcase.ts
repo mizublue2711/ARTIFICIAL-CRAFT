@@ -23,9 +23,18 @@ export interface ProjectLinks {
   liveUrl: string;
 }
 
+export interface ShowcaseGalleryItem {
+  title: string;
+  src: string;
+  tag: string;
+}
+
 export interface ShowcaseProject {
   id: string; // slug
   title: string;
+  category?: string;
+  summary?: string;
+  videoSrc?: string;
   tags: string[];
   dateText: string; // e.g. "Nov 2026"
   impressiveMetric: string;
@@ -35,6 +44,7 @@ export interface ShowcaseProject {
   coreSolution: string; // Giải pháp cốt lõi
   behindTheScenes: ProjectBehindTheScenes;
   media: ProjectMedia;
+  gallery?: ShowcaseGalleryItem[];
   links: ProjectLinks;
   bannerSuiteConfig?: Record<string, unknown>;
   ctaLabel?: string;

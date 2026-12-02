@@ -1,16 +1,22 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { motion } from 'framer-motion';
 import { ShowcaseProject } from '@/types/showcase';
 import { useTranslation } from '@/context/useLanguage';
 import { itemFadeUpVariants } from '@/components/motion/ScrollDirectorSection';
 import { KeepsakeBannerSuiteWrapper } from '@/components/showcase/KeepsakeBannerSuiteWrapper';
+import { ShowcaseLaptopViewport } from '@/components/showcase/ShowcaseLaptopViewport';
 import {
+  ChevronLeft,
+  ChevronRight,
   Compass,
   Cpu,
   CheckCircle2,
   ExternalLink,
+  Maximize2,
   Play,
   Sparkles,
+  X,
 } from 'lucide-react';
 
 interface ShowcaseProjectCardProps {
@@ -32,6 +38,25 @@ export const ShowcaseProjectCard: React.FC<ShowcaseProjectCardProps> = ({ projec
     url: project.media.youtubeEmbedUrl || allImages[0] || '',
     index: 0,
   });
+  const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
+  const galleryItems = project.gallery ?? [];
+
+  useEffect(() => {
+    if (lightboxIndex === null || galleryItems.length === 0) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setLightboxIndex(null);
+      } else if (e.key === 'ArrowRight') {
+        setLightboxIndex((prev) => (prev === null ? null : (prev + 1) % galleryItems.length));
+      } else if (e.key === 'ArrowLeft') {
+        setLightboxIndex((prev) =>
+          prev === null ? null : (prev - 1 + galleryItems.length) % galleryItems.length
+        );
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [lightboxIndex, galleryItems.length]);
 
   // Pull localized content from showcase dictionary if available
   const showcaseI18n = t.showcase;
@@ -97,11 +122,11 @@ export const ShowcaseProjectCard: React.FC<ShowcaseProjectCardProps> = ({ projec
 
           {/* Impressive Metric Banner */}
           <div className="p-3.5 border border-[#5322FF]/40 bg-[#5322FF]/10">
-            <div className="flex items-center gap-2 type-telemetry-tag font-bold mb-1">
+            <div className="flex items-center gap-2 type-telemetry-tag font-bold mb-1.5">
               <Sparkles className="w-3.5 h-3.5" />
               <span>{showcaseI18n?.metricLabel || 'KEY MILESTONE'}</span>
             </div>
-            <p className="type-node-meta text-zinc-200 leading-relaxed">
+            <p className="type-body-narrative text-zinc-200">
               {impressiveMetric}
             </p>
           </div>
@@ -152,28 +177,28 @@ export const ShowcaseProjectCard: React.FC<ShowcaseProjectCardProps> = ({ projec
             </div>
             <div className="space-y-3">
               <div>
-                <span className="type-telemetry-tag font-bold block mb-0.5">
+                <span className="type-telemetry-tag font-bold block mb-1">
                   [01] {showcaseI18n?.strategy || 'Strategy'}:
                 </span>
-                <span className="type-body-narrative">
+                <p className="type-body-narrative">
                   {strategicAngle}
-                </span>
+                </p>
               </div>
               <div>
-                <span className="type-telemetry-tag text-[#5322FF] font-bold block mb-0.5">
+                <span className="type-telemetry-tag text-[#5322FF] font-bold block mb-1">
                   [02] {showcaseI18n?.execution || 'Execution'}:
                 </span>
-                <span className="type-body-narrative">
+                <p className="type-body-narrative">
                   {technicalAngle}
-                </span>
+                </p>
               </div>
               <div>
-                <span className="type-telemetry-tag text-[#10B981] font-bold block mb-0.5">
+                <span className="type-telemetry-tag text-[#10B981] font-bold block mb-1">
                   [03] {showcaseI18n?.impact || 'Impact'}:
                 </span>
-                <span className="type-body-narrative">
+                <p className="type-body-narrative">
                   {deliverableAngle}
-                </span>
+                </p>
               </div>
             </div>
           </div>
@@ -185,8 +210,72 @@ export const ShowcaseProjectCard: React.FC<ShowcaseProjectCardProps> = ({ projec
             <KeepsakeBannerSuiteWrapper config={project.bannerSuiteConfig} />
           ) : (
             <>
-              {/* Primary Interactive Stage Viewport */}
-              <div className="relative aspect-video w-full bg-black border border-zinc-800 overflow-hidden flex items-center justify-center">
+              {/* Top Section (Hero 3D Stage): 3D MacBook Pro Video Viewport */}
+              {project.videoSrc && (
+                <ShowcaseLaptopViewport videoSrc={project.videoSrc} title={title} />
+              )}
+
+              {/* Blueprint Quad-Grid (4-Column Responsive Gallery) */}
+              {galleryItems.length > 0 ? (
+                <div className="flex flex-col space-y-3">
+                  <div className="flex items-center justify-between px-3 py-1.5 border border-zinc-800 bg-zinc-950/80">
+                    <span className="type-telemetry-tag text-[#00E5FF] font-bold">
+                      [ BLUEPRINT QUAD-GRID // {String(galleryItems.length).padStart(2, '0')} ASSETS ]
+                    </span>
+                    <span className="type-node-meta text-zinc-500">
+                      CLICK TILE TO INSPECT
+                    </span>
+                  </div>
+
+                  <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
+                    {galleryItems.map((item, gIdx) => (
+                      <button
+                        key={`${project.id}-gallery-${item.tag}`}
+                        type="button"
+                        onClick={() => setLightboxIndex(gIdx)}
+                        className="group relative flex flex-col border border-zinc-800 bg-[#06070b] overflow-hidden text-left transition-all duration-300 hover:border-[#00E5FF] hover:shadow-[0_0_16px_rgba(0,229,255,0.2)] cursor-pointer"
+                      >
+                        <div className="relative aspect-[4/3] w-full overflow-hidden bg-black">
+                          <img
+                            src={item.src}
+                            alt={item.title}
+                            className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                            loading="lazy"
+                          />
+                          <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-60 group-hover:opacity-30 transition-opacity" />
+                          <span className="absolute top-1.5 right-1.5 p-1 bg-black/75 border border-zinc-700 text-zinc-300 opacity-0 group-hover:opacity-100 transition-opacity">
+                            <Maximize2 className="w-3 h-3 text-[#00E5FF]" />
+                          </span>
+                        </div>
+                        <div className="p-2 border-t border-zinc-800/90 bg-[#09090d]">
+                          <span className="block type-telemetry-tag text-[#00E5FF] font-bold leading-tight mb-0.5">
+                            [ {item.tag} ]
+                          </span>
+                          <span className="block type-node-meta text-zinc-300 truncate">
+                            {item.title}
+                          </span>
+                        </div>
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              ) : (
+                /* Secondary Section (Artwork & Blueprint Preview) */
+                (allImages.length > 0 || project.media.youtubeEmbedUrl) && (
+                <div className="flex flex-col space-y-4">
+                  {project.videoSrc && (
+                    <div className="flex items-center justify-between px-3 py-1.5 border border-zinc-800 bg-zinc-950/80">
+                      <span className="type-telemetry-tag text-[#00E5FF] font-bold">
+                        [ STATIC ASSET / 2D BLUEPRINT ]
+                      </span>
+                      <span className="type-node-meta text-zinc-500">
+                        {allImages.length} {allImages.length === 1 ? 'ASSET' : 'ASSETS'}
+                      </span>
+                    </div>
+                  )}
+
+                  {/* Primary Interactive Stage Viewport */}
+                  <div className="relative aspect-video w-full bg-black border border-zinc-800 overflow-hidden flex items-center justify-center">
                 {/* Subtle Cybernetic CAD Background Grid (Behind Image at z-0) */}
                 <div
                   className="absolute inset-0 pointer-events-none opacity-20 z-0"
@@ -281,7 +370,10 @@ export const ShowcaseProjectCard: React.FC<ShowcaseProjectCardProps> = ({ projec
                     </button>
                   );
                 })}
-              </div>
+                  </div>
+                </div>
+                )
+              )}
             </>
           )}
 
@@ -297,6 +389,84 @@ export const ShowcaseProjectCard: React.FC<ShowcaseProjectCardProps> = ({ projec
           </a>
         </div>
       </div>
+
+      {/* Portaled Blueprint Quad-Grid Lightbox */}
+      {lightboxIndex !== null &&
+        galleryItems[lightboxIndex] &&
+        createPortal(
+          <div
+            role="dialog"
+            aria-modal="true"
+            aria-label={galleryItems[lightboxIndex].title}
+            onClick={() => setLightboxIndex(null)}
+            className="fixed inset-0 z-[100] bg-black/90 backdrop-blur-sm flex items-center justify-center p-4 sm:p-8 font-mono"
+          >
+            <div
+              onClick={(e) => e.stopPropagation()}
+              className="relative max-w-5xl w-full border border-zinc-700 bg-[#09090B] shadow-[0_0_50px_rgba(0,229,255,0.18)]"
+            >
+              <div className="flex items-center justify-between px-4 py-3 border-b border-zinc-800 bg-[#0c0c12]">
+                <div className="flex items-center gap-3">
+                  <span className="type-telemetry-tag text-[#00E5FF] font-bold">
+                    [ {galleryItems[lightboxIndex].tag} ]
+                  </span>
+                  <span className="type-node-meta text-zinc-200 font-semibold">
+                    {galleryItems[lightboxIndex].title}
+                  </span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <span className="type-node-meta text-zinc-500 mr-2">
+                    {lightboxIndex + 1} / {galleryItems.length}
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() => setLightboxIndex(null)}
+                    aria-label="Close blueprint preview"
+                    className="p-1.5 border border-zinc-800 text-zinc-400 hover:text-white hover:border-[#00E5FF] transition-colors cursor-pointer"
+                  >
+                    <X className="w-4 h-4" />
+                  </button>
+                </div>
+              </div>
+
+              <div className="relative bg-black flex items-center justify-center max-h-[75vh] overflow-hidden">
+                <img
+                  src={galleryItems[lightboxIndex].src}
+                  alt={galleryItems[lightboxIndex].title}
+                  className="max-h-[75vh] w-auto object-contain"
+                />
+
+                {galleryItems.length > 1 && (
+                  <>
+                    <button
+                      type="button"
+                      onClick={() =>
+                        setLightboxIndex(
+                          (lightboxIndex - 1 + galleryItems.length) % galleryItems.length
+                        )
+                      }
+                      aria-label="Previous blueprint"
+                      className="absolute left-3 top-1/2 -translate-y-1/2 p-2 bg-black/80 border border-zinc-700 text-zinc-200 hover:border-[#00E5FF] hover:text-[#00E5FF] transition-colors cursor-pointer"
+                    >
+                      <ChevronLeft className="w-5 h-5" />
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() =>
+                        setLightboxIndex((lightboxIndex + 1) % galleryItems.length)
+                      }
+                      aria-label="Next blueprint"
+                      className="absolute right-3 top-1/2 -translate-y-1/2 p-2 bg-black/80 border border-zinc-700 text-zinc-200 hover:border-[#00E5FF] hover:text-[#00E5FF] transition-colors cursor-pointer"
+                    >
+                      <ChevronRight className="w-5 h-5" />
+                    </button>
+                  </>
+                )}
+              </div>
+            </div>
+          </div>,
+          document.body
+        )}
     </article>
   );
 };

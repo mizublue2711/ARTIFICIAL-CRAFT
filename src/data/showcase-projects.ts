@@ -85,6 +85,47 @@ export const SHOWCASE_PROJECTS: ShowcaseProject[] = [
     "ctaLabel": "LIVE SANDBOX ↗"
   },
   {
+    "id": "automated-packaging-foundry",
+    "title": "AUTOMATED PACKAGING FOUNDRY // 3D ORIGAMI",
+    "category": "PARAMETRIC PACKAGING & 3D SIMULATION",
+    "summary": "Parametric 3D evaluation webapp for automated packaging pipelines: inspect 2D flat diecut sheets, experience 360° interactive fold kinematics with Kraft & Glossy shaders, and export showcase video recordings.",
+    "videoSrc": "/assets/videos/showcase/packaging-foundry-loop.webm",
+    "tags": [
+      "2D Diecut CAD",
+      "3D Origami Physics",
+      "Kraft Corrugated",
+      "Glossy Coating",
+      "WebM 60FPS"
+    ],
+    "dateText": "Dec 2026",
+    "impressiveMetric": "Parametric 2D-to-3D origami fold kinematics running at 60 FPS with PBR Kraft corrugated & glossy coating shaders and instant WebM showcase capture.",
+    "about": "Parametric 3D evaluation webapp for automated packaging pipelines: inspect 2D flat diecut sheets, experience 360° interactive fold kinematics with Kraft & Glossy shaders, and export showcase video recordings.",
+    "contextObstacle": "Structural packaging teams struggle to bridge 2D CAD diecut layouts and real-world 3D box fold assembly before physical prototyping.",
+    "technicalObstacle": "Computing hierarchical multi-panel origami fold matrices without Z-fighting or UV seam tearing across arbitrary box dimensions requires deterministic bone-pivot kinematics.",
+    "coreSolution": "Built a parametric 3D origami engine with live 2D diecut inspection, physically-based Kraft & Glossy surface shaders, and browser-native 60 FPS WebM recording export.",
+    "behindTheScenes": {
+      "strategicAngle": "Unified 2D flat diecut CAD verification and 360° 3D fold simulation into a zero-install browser evaluation foundry.",
+      "technicalAngle": "Engineered hierarchical crease-hinge kinematics with procedural Kraft corrugated fiber and specular glossy coating PBR shaders.",
+      "deliverableAngle": "Delivered instant WebM 60 FPS showcase recording exports directly from the interactive 3D viewport."
+    },
+    "media": {
+      "heroBannerUrl": "/assets/showcase/packaging-foundry-hero.webp",
+      "featureImages": [
+        "/assets/showcase/packaging-foundry-detail.webp"
+      ]
+    },
+    "gallery": [
+      { "title": "2D Flat Diecut CAD", "src": "/assets/showcase/packaging/diecut-flat-sheet.webp", "tag": "01 // 2D CAD" },
+      { "title": "Kraft Corrugated Shader", "src": "/assets/showcase/packaging/box-kraft-corrugated.webp", "tag": "02 // KRAFT" },
+      { "title": "Glossy Coated Paper", "src": "/assets/showcase/packaging/box-glossy-coated.webp", "tag": "03 // GLOSSY" },
+      { "title": "3D Folding Assembly", "src": "/assets/showcase/packaging/box-assembly-step.webp", "tag": "04 // ASSEMBLY" }
+    ],
+    "links": {
+      "liveUrl": "https://automated-packaging-foundry.artificialcraft.space/"
+    },
+    "ctaLabel": "LAUNCH 3D FOUNDRY ↗"
+  },
+  {
     "id": "puffy-3d-creative-engine",
     "title": "Puffy 3D Showroom & Creative Engine",
     "tags": [
@@ -102,6 +143,7 @@ export const SHOWCASE_PROJECTS: ShowcaseProject[] = [
       "technicalAngle": "Built an interactive cutaway inspection mechanism that separates internal pocket coils, gel memory foam, and cooling fabrics on click.",
       "deliverableAngle": "Created a single-click canvas snapshot tool that exports high-res transparent product renders with pre-aligned logos in under 5 seconds."
     },
+    "videoSrc": "/assets/videos/showcase/enter-to-dream-loop.webm",
     "media": {
       "heroBannerUrl": "https://raw.githubusercontent.com/mizublue2711/mizublue2711/main/assets/PUFFY/2.png",
       "featureImages": [
@@ -134,6 +176,7 @@ export const SHOWCASE_PROJECTS: ShowcaseProject[] = [
       "technicalAngle": "Reduced post-production map rendering from half a day of manual After Effects keyframing down to an automated 45-second render.",
       "deliverableAngle": "Integrated an automated linguistic pipeline generating synchronized English/Vietnamese subtitles and structured video descriptions instantly."
     },
+    "videoSrc": "/assets/videos/showcase/vibepath-loop.webm",
     "media": {
       "heroBannerUrl": "https://framerusercontent.com/images/YpJLHbSHCtBg3WG1R72EwAJDbbE.png",
       "featureImages": [

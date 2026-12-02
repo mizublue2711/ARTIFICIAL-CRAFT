@@ -13,6 +13,7 @@
     "tree:sync": "python3 scripts/generate_repo_tree.py"
   },
   "dependencies": {
+    "@react-three/fiber": "^8.18.0",
     "@remotion/player": "^4.0.539",
     "@supabase/supabase-js": "^2.57.4",
     "@types/papaparse": "^5.5.2",

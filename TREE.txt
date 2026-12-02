@@ -1,7 +1,7 @@
 # ============================================================================
 # ARTIFICIAL-CRAFT // SỔ HỘ KHẨU REPOSITORY (SSOT DIRECTORY TREE)
 # Generated automatically by: scripts/generate_repo_tree.py
-# Last Scan: 2026-12-01T17:43:47.448066+00:00
+# Last Scan: 2026-12-02T16:09:36.262101+00:00
 # ============================================================================
 
 ARTIFICIAL-CRAFT/
@@ -29,11 +29,23 @@ ARTIFICIAL-CRAFT/
 │   └── master-flipbook-registry-guide.md
 ├── public/
 │   ├── assets/
-│   │   └── showcase/
-│   │       ├── banner-cosrx.jpg
-│   │       ├── banner-gsshop.jpg
-│   │       ├── banner-meritz.jpg
-│   │       └── banner-xexymix.jpg
+│   │   ├── showcase/
+│   │   │   ├── packaging/
+│   │   │   │   ├── box-assembly-step.webp
+│   │   │   │   ├── box-glossy-coated.webp
+│   │   │   │   ├── box-kraft-corrugated.webp
+│   │   │   │   └── diecut-flat-sheet.webp
+│   │   │   ├── banner-cosrx.jpg
+│   │   │   ├── banner-gsshop.jpg
+│   │   │   ├── banner-meritz.jpg
+│   │   │   ├── banner-xexymix.jpg
+│   │   │   ├── packaging-foundry-detail.webp
+│   │   │   └── packaging-foundry-hero.webp
+│   │   └── videos/
+│   │       └── showcase/
+│   │           ├── enter-to-dream-loop.webm
+│   │           ├── packaging-foundry-loop.webm
+│   │           └── vibepath-loop.webm
 │   ├── favicon.ico
 │   └── favicon.svg
 ├── scripts/
@@ -168,6 +180,7 @@ ARTIFICIAL-CRAFT/
 │   │   │   └── Navbar.tsx
 │   │   ├── showcase/
 │   │   │   ├── KeepsakeBannerSuiteWrapper.tsx
+│   │   │   ├── ShowcaseLaptopViewport.tsx
 │   │   │   └── ShowcaseProjectCard.tsx
 │   │   ├── studio/
 │   │   │   ├── templates/
@@ -434,6 +447,9 @@ ARTIFICIAL-CRAFT/
 │   │   ├── Robotics.tsx
 │   │   └── ShowcasePage.tsx
 │   ├── sub_assemblies/
+│   │   ├── 3d/
+│   │   │   ├── MacBookPro3DStage.meta.json
+│   │   │   └── MacBookPro3DStage.tsx
 │   │   └── banner-ui/
 │   │       └── banner-keepsake-suite/
 │   │           ├── banner-keepsake-suite.meta.json
