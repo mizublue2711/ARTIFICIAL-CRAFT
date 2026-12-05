@@ -1,7 +1,7 @@
 # ============================================================================
 # ARTIFICIAL-CRAFT // SỔ HỘ KHẨU REPOSITORY (SSOT DIRECTORY TREE)
 # Generated automatically by: scripts/generate_repo_tree.py
-# Last Scan: 2026-12-02T16:09:36.262101+00:00
+# Last Scan: 2026-12-05T06:40:26.249318+00:00
 # ============================================================================
 
 ARTIFICIAL-CRAFT/
@@ -27,6 +27,24 @@ ARTIFICIAL-CRAFT/
 │   ├── jules-vibepath-flipbook-drafts.md
 │   ├── master-flipbook-registry-guide-v2.md
 │   └── master-flipbook-registry-guide.md
+├── notebooklm_export/
+│   ├── docs.txt
+│   ├── drafts.txt
+│   ├── root.txt
+│   ├── scripts.txt
+│   ├── site-configs.txt
+│   ├── src.txt
+│   ├── src_app.txt
+│   ├── src_components.txt
+│   ├── src_context.txt
+│   ├── src_core.txt
+│   ├── src_data.txt
+│   ├── src_hooks.txt
+│   ├── src_lib.txt
+│   ├── src_locales.txt
+│   ├── src_pages.txt
+│   ├── src_sub_assemblies.txt
+│   └── src_types.txt
 ├── public/
 │   ├── assets/
 │   │   ├── showcase/
@@ -77,6 +95,7 @@ ARTIFICIAL-CRAFT/
 │   ├── components/
 │   │   ├── about/
 │   │   │   └── AboutClient.tsx
+│   │   ├── capital/
 │   │   ├── flipbook/
 │   │   │   ├── blocks/
 │   │   │   │   ├── CoverBlock.tsx
@@ -449,16 +468,20 @@ ARTIFICIAL-CRAFT/
 │   ├── sub_assemblies/
 │   │   ├── 3d/
 │   │   │   ├── MacBookPro3DStage.meta.json
-│   │   │   └── MacBookPro3DStage.tsx
-│   │   └── banner-ui/
-│   │       └── banner-keepsake-suite/
-│   │           ├── banner-keepsake-suite.meta.json
-│   │           ├── contract-sample.json
-│   │           ├── index.js
-│   │           ├── locales.json
-│   │           ├── README.md
-│   │           ├── schema.json
-│   │           └── style.css
+│   │   │   ├── MacBookPro3DStage.tsx
+│   │   │   ├── StudioLightingRig.meta.json
+│   │   │   └── StudioLightingRig.tsx
+│   │   ├── banner-ui/
+│   │   │   └── banner-keepsake-suite/
+│   │   │       ├── banner-keepsake-suite.meta.json
+│   │   │       ├── contract-sample.json
+│   │   │       ├── index.js
+│   │   │       ├── locales.json
+│   │   │       ├── README.md
+│   │   │       ├── schema.json
+│   │   │       └── style.css
+│   │   └── docs/
+│   │       └── # 💻 HƯỚNG DẪN KỸ THUẬT: SỬ DỤNG 3D MACB.md
 │   ├── types/
 │   │   ├── craft-studio.ts
 │   │   ├── flipbook.ts

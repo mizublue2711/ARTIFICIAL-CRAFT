@@ -1,9 +1,9 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
 import * as THREE from 'three';
-import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
 import { useInViewport } from '@/hooks/useInViewport';
 import { MacBookPro3DStage } from '@/sub_assemblies/3d/MacBookPro3DStage';
+import { StudioLightingRig } from '@/sub_assemblies/3d/StudioLightingRig';
 
 interface ShowcaseLaptopViewportProps {
   videoSrc: string;
@@ -16,32 +16,10 @@ interface LaptopStageRigProps {
   isZoomed: boolean;
 }
 
-const StudioEnvironment: React.FC = () => {
-  const { gl, scene } = useThree();
-
-  useEffect(() => {
-    const pmremGenerator = new THREE.PMREMGenerator(gl);
-    pmremGenerator.compileEquirectangularShader();
-    const roomEnv = new RoomEnvironment();
-    const envRT = pmremGenerator.fromScene(roomEnv, 0.04);
-    const previousEnv = scene.environment;
-    scene.environment = envRT.texture;
-
-    return () => {
-      scene.environment = previousEnv;
-      envRT.dispose();
-      roomEnv.dispose();
-      pmremGenerator.dispose();
-    };
-  }, [gl, scene]);
-
-  return null;
-};
-
 const CameraRig: React.FC<{ isZoomed: boolean }> = ({ isZoomed }) => {
   const lookTargetRef = useRef(new THREE.Vector3(0, 0.72, -0.3));
 
-  const standardPos = useMemo(() => new THREE.Vector3(0, 1.4, 3.2), []);
+  const standardPos = useMemo(() => new THREE.Vector3(0, 1.4, 2.8), []);
   const zoomedPos = useMemo(() => new THREE.Vector3(0, 1.15, 1.6), []);
   const standardLook = useMemo(() => new THREE.Vector3(0, 0.72, -0.3), []);
   const zoomedLook = useMemo(() => new THREE.Vector3(0, 1.15, 0), []);
@@ -82,11 +60,12 @@ const LaptopStageRig: React.FC<LaptopStageRigProps> = ({ screenTexture, isZoomed
     <group ref={laptopRef} position={[0, 0, 0]} rotation={[0.04, initialY, 0]}>
       <MacBookPro3DStage
         progress={1.0}
+        floating={!isZoomed}
         screenTexture={screenTexture}
         finish="space-gray"
-        screenEmissive={0.28}
+        screenEmissive={0.25}
         openAngleDeg={115}
-        scale={0.85}
+        scale={0.88}
       />
     </group>
   );
@@ -179,28 +158,16 @@ export const ShowcaseLaptopViewport: React.FC<ShowcaseLaptopViewportProps> = ({
           frameloop={isInView ? 'always' : 'never'}
           dpr={[1, 2]}
           shadows
-          camera={{ position: [0, 1.4, 3.2], fov: 42 }}
+          camera={{ position: [0, 1.4, 2.8], fov: 32 }}
           gl={{ antialias: true, alpha: true, powerPreference: 'high-performance' }}
         >
           <fog attach="fog" args={['#06070b', 5.5, 13.5]} />
-          <StudioEnvironment />
           <CameraRig isZoomed={isZoomed} />
 
           {/* Spatial 3D Perspective Floor Grid */}
           <gridHelper args={[18, 36, '#1E2235', '#0D101A']} position={[0, -0.05, 0]} />
 
-          {/* Key, Rim & Rear Underglow Illumination */}
-          <ambientLight intensity={0.45} />
-          <directionalLight
-            position={[4, 6, 5]}
-            intensity={1.5}
-            castShadow
-            shadow-mapSize-width={1024}
-            shadow-mapSize-height={1024}
-          />
-          <directionalLight position={[-3, 3.5, -4]} intensity={1.5} color="#E0F7FA" />
-          <pointLight position={[0, -0.5, -2]} intensity={1.6} distance={8} color="#00E5FF" />
-          <pointLight position={[0, 2.5, 3]} intensity={0.6} color="#ffffff" />
+          <StudioLightingRig progress={1.0} />
 
           <LaptopStageRig screenTexture={videoTexture} isZoomed={isZoomed} />
         </Canvas>
